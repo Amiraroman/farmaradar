@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FarmaRadar · Precios de farmacia en Cochabamba</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#inicio">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#ff5d73"/><path d="M16 9h8v7h7v8h-7v7h-8v-7H9v-8h7z" fill="#fff"/></svg>
+      <span>Farma<b>Radar</b></span>
+    </a>
+    <nav class="tabs" aria-label="Secciones">
+      <a href="#inicio">Inicio</a>
+      <a href="#precios">Precios</a>
+      <a href="#modelo">Modelo</a>
+      <a href="#productos">Productos</a>
+      <a href="#metodo">Método</a>
+    </nav>
+    <button id="tema" class="btn" type="button">Modo oscuro</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="error" class="error" role="alert" hidden>
+    <h2>Error al leer los datos</h2>
+    <p id="error-detalle"></p>
+    <p class="muted">No se muestran cifras para evitar resultados incorrectos. Abre el sitio desde GitHub Pages o con Live Server en VS Code, no con doble clic.</p>
+  </div>
+
+  <div id="contenido" hidden>
+    <section class="hero vista" data-vista="inicio">
+      <div>
+        <p class="pill">Cochabamba · catálogo web</p>
+        <h1>¿Cuánto cuesta cuidarte en <em>cada farmacia</em>?</h1>
+        <p>Farmacorp y Farmacias Chávez, comparadas en medicamentos y productos para mamá y bebé.</p>
+        <p class="small">Proyecto de <b>Amira Roman</b> · Big Data Analytics</p>
+        <dl class="facts" id="facts"></dl>
+      </div>
+      <svg class="art" viewBox="0 0 360 280" aria-hidden="true">
+        <circle cx="190" cy="140" r="128" fill="#fff" opacity=".55"/>
+        <rect x="132" y="52" width="86" height="28" rx="8" fill="#26306b"/>
+        <rect x="116" y="76" width="118" height="160" rx="24" fill="#5967e8"/>
+        <rect x="116" y="122" width="118" height="72" fill="#fff"/>
+        <path d="M165 138h20v14h14v20h-14v14h-20v-14h-14v-20h14z" fill="#ff5d73"/>
+        <g transform="rotate(-35 66 190)"><rect x="22" y="172" width="90" height="36" rx="18" fill="#ffc94d"/><path d="M67 172h27a18 18 0 0 1 0 36H67z" fill="#ff5d73"/></g>
+        <g transform="rotate(12 285 170)"><rect x="262" y="128" width="52" height="106" rx="18" fill="#7fd4f5"/><rect x="258" y="112" width="60" height="20" rx="6" fill="#26306b"/><path d="M274 112c0-14 6-12 6-26a8 8 0 0 1 16 0c0 14 6 12 6 26z" fill="#ffc94d"/><path d="M272 156h16M272 174h24M272 192h16" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g>
+        <circle cx="76" cy="82" r="22" fill="#fff"/><path d="M62 96l28-28" stroke="#c9cdf5" stroke-width="4"/>
+        <circle cx="300" cy="62" r="13" fill="#ff5d73"/><circle cx="62" cy="250" r="10" fill="#5967e8"/>
+      </svg>
+    </section>
+
+    <div class="filtros" id="filtros">
+      <div class="grupo" role="group" aria-label="Categoría" id="f-categoria">
+        <button type="button" data-v="todas" aria-pressed="true">Todo</button>
+        <button type="button" data-v="medicamentos" aria-pressed="false">💊 Medicamentos</button>
+        <button type="button" data-v="mama_bebe" aria-pressed="false">🍼 Mamá y bebé</button>
+      </div>
+      <div class="grupo" role="group" aria-label="Tienda" id="f-tienda">
+        <button type="button" data-v="todas" aria-pressed="true">Ambas tiendas</button>
+        <button type="button" data-v="Farmacorp" aria-pressed="false"><i class="k k-corp"></i>Farmacorp</button>
+        <button type="button" data-v="Farmacias Chávez" aria-pressed="false"><i class="k k-chavez"></i>Chávez</button>
+      </div>
+      <p id="estado-filtro" aria-live="polite"></p>
+    </div>
+
+    <section class="vista" data-vista="inicio">
+      <div class="stats" id="stats"></div>
+      <h2>Indicadores clave</h2>
+      <p class="sub">Comparan o describen tiendas concretas: responden al filtro de categoría, no al de tienda.</p>
+      <div class="kpis" id="kpis"></div>
+      <div class="grid-2">
+        <figure class="card">
+          <h3>Marcas con más productos</h3>
+          <p class="sub">Según la selección actual.</p>
+          <div class="lienzo" style="height:300px"><canvas id="marcas" role="img" aria-label="Marcas con más productos"></canvas></div>
+        </figure>
+        <figure class="card">
+          <h3>Cuántos productos hay en cada rango de precio</h3>
+          <p class="sub">Porcentaje por tienda. Incluye precios por envase y unitarios: no compara productos equivalentes.</p>
+          <div class="lienzo" style="height:300px"><canvas id="tramos" role="img" aria-label="Distribución de productos por rango de precio"></canvas></div>
+        </figure>
+      </div>
+      <div class="grid-2">
+        <div class="card"><h3>Hallazgos</h3><p class="sub">Sobre toda la captura publicada.</p><ul class="insights" id="lista-hallazgos"></ul></div>
+        <div class="card rx"><h3>℞ Recomendaciones</h3><p class="sub">Sobre toda la captura publicada.</p><ul class="insights" id="lista-recomendaciones"></ul></div>
+      </div>
+    </section>
+
+    <section class="vista" data-vista="precios">
+      <h2>Rango de precios publicados</h2>
+      <p class="sub">La barra cubre la mitad central (percentil 25 a 75) y el punto es la mediana. Escala logarítmica. La mezcla de productos difiere: no indica cuál tienda es más cara.</p>
+      <div class="card"><div id="rangos"></div></div>
+      <h2>Mismo producto, dos precios</h2>
+      <p class="sub" id="pares-resumen"></p>
+      <div class="pares" id="lista-pares"></div>
+    </section>
+
+    <section class="vista" data-vista="modelo">
+      <h2>Modelo de precio esperado</h2>
+      <p class="sub" id="modelo-resumen"></p>
+      <div class="stats" id="metricas"></div>
+      <div class="grid-2">
+        <figure class="card">
+          <h3>Precio real frente a estimado</h3>
+          <p class="sub">Sobre la diagonal, el modelo estima más que lo publicado.</p>
+          <label class="check"><input type="checkbox" id="solo-prueba" checked> Solo conjunto de prueba</label>
+          <div class="lienzo" style="height:380px"><canvas id="dispersion" role="img" aria-label="Precio real frente a estimado"></canvas></div>
+          <p class="sub" id="disp-n"></p>
+        </figure>
+        <figure class="card">
+          <h3>Qué pesa en la estimación</h3>
+          <p class="sub">SHAP absoluto medio, modelo completo (no cambia con filtros). Describe al modelo, no causas.</p>
+          <div class="lienzo" style="height:320px"><canvas id="shap" role="img" aria-label="Importancia de variables según SHAP"></canvas></div>
+          <div class="caso" id="caso"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="vista" data-vista="productos">
+      <h2>Explorador de productos</h2>
+      <p class="sub">Una estimación lejana al precio publicado sugiere revisar el producto; no significa que el precio esté mal.</p>
+      <div class="card">
+        <div class="herramientas">
+          <input id="buscar" type="search" placeholder="Buscar por nombre o marca" aria-label="Buscar producto">
+          <span class="muted" id="conteo"></span>
+        </div>
+        <div class="scroll">
+          <table>
+            <thead><tr>
+              <th data-k="nombre">Producto</th><th data-k="tienda">Tienda</th><th data-k="tipo_precio">Tipo</th>
+              <th data-k="precio_bob" class="num">Publicado</th><th data-k="precio_predicho" class="num">Estimado</th>
+              <th data-k="error_pct" class="num">Diferencia</th><th data-k="particion">Conjunto</th>
+            </tr></thead>
+            <tbody id="filas"></tbody>
+          </table>
+        </div>
+        <div class="pager">
+          <button type="button" class="btn" id="ant">Anterior</button>
+          <span id="pagina"></span>
+          <button type="button" class="btn" id="sig">Siguiente</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="vista" data-vista="metodo">
+      <div id="monitoreo" hidden>
+        <h2>Cambios frente a la captura de referencia</h2>
+        <p class="sub">Antes de leer cambios de precio, revisar la cobertura. Un cambio en los datos no demuestra que el modelo haya empeorado.</p>
+        <div class="stats" id="monitoreo-datos"></div>
+      </div>
+      <h2>Método, fuentes y límites</h2>
+      <p class="sub">Las cifras se leen de los archivos exportados por el cuaderno.</p>
+      <div class="grid-3">
+        <div class="card"><h3>Fórmulas</h3><dl class="formulas" id="formulas"></dl></div>
+        <div class="card"><h3>Fuentes y actualización</h3><div id="fuentes"></div></div>
+        <div class="card"><h3>Limitaciones</h3><ul class="insights" id="limites"></ul></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer><div class="wrap">Proyecto académico independiente, sin afiliación con Farmacorp ni Farmacias Chávez. No es una recomendación médica ni de compra.</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

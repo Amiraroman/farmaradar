@@ -1,0 +1,78 @@
+{
+  "generado_utc": "2026-12-08T04:24:42.076404+00:00",
+  "captura_referencia": "2026-12-07",
+  "modelo_elegido": "Random Forest",
+  "modelo_explicado_shap": "Random Forest",
+  "parametros": {
+    "modelo__max_features": "0.5",
+    "modelo__min_samples_leaf": "1",
+    "modelo__n_estimators": "200"
+  },
+  "objetivo": "log_precio = log1p(precio_bob)",
+  "predictoras": [
+    "tienda",
+    "categoria",
+    "marca",
+    "forma",
+    "tipo_producto",
+    "tipo_precio",
+    "n_unidades",
+    "ml",
+    "g",
+    "mg",
+    "es_generico",
+    "largo_nombre",
+    "n_palabras"
+  ],
+  "variables_categoricas": [
+    "tienda",
+    "categoria",
+    "marca",
+    "forma",
+    "tipo_producto",
+    "tipo_precio"
+  ],
+  "variables_numericas": [
+    "n_unidades",
+    "ml",
+    "g",
+    "mg",
+    "es_generico",
+    "largo_nombre",
+    "n_palabras"
+  ],
+  "n_entrenamiento": 379,
+  "n_validacion": 80,
+  "n_prueba": 81,
+  "semilla": 42,
+  "metricas_prueba": [
+    {
+      "modelo": "Línea base",
+      "n": 81,
+      "MAE_Bs": 31.252,
+      "RMSE_Bs": 61.288,
+      "MdAPE_%": 49.746,
+      "dentro_±20%": 16.049,
+      "MAE_log": 0.668,
+      "R2_log": 0.681
+    },
+    {
+      "modelo": "Modelo: Random Forest",
+      "n": 81,
+      "MAE_Bs": 16.568,
+      "RMSE_Bs": 42.904,
+      "MdAPE_%": 30.906,
+      "dentro_±20%": 34.568,
+      "MAE_log": 0.369,
+      "R2_log": 0.887
+    }
+  ],
+  "versiones": {
+    "python": "3.13.18",
+    "scikit_learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "shap": "0.54.1"
+  },
+  "nota": "Predice el precio publicado en catalogo web; no estima ventas, demanda, inventario ni rentabilidad."
+}

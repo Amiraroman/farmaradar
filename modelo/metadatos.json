@@ -1,0 +1,105 @@
+{
+  "generado_utc": "2026-12-08T04:24:47+00:00",
+  "commit": "se completa en GitHub Actions",
+  "captura_referencia": "2026-12-07",
+  "captura_actualizacion": null,
+  "fuentes": [
+    {
+      "tienda": "Farmacorp",
+      "sitio": "https://farmacorp.com",
+      "categorias": [
+        "medicamentos",
+        "mama_bebe"
+      ]
+    },
+    {
+      "tienda": "Farmacias Chávez",
+      "sitio": "https://www.farmaciaschavez.com.bo",
+      "categorias": [
+        "medicamentos",
+        "mama_bebe"
+      ]
+    }
+  ],
+  "extraccion": {
+    "herramienta": "Apify",
+    "actor": "apify/e-commerce-scraping-tool"
+  },
+  "unidades": "Bolivianos (Bs). Medicamentos 'unitario' = precio por tableta/capsula/sobre/ampolla; 'envase' = precio por frasco o caja",
+  "indicadores": [
+    {
+      "id": "I1",
+      "nombre": "Razon de precios Farmacorp/Chavez",
+      "formula": "mediana(precio_farmacorp / precio_chavez) en pares de confianza alta (mismo producto) por categoria"
+    },
+    {
+      "id": "I2",
+      "nombre": "Descuento visible en Chavez",
+      "formula": "productos de Chavez con precio regular > precio vigente / total de productos de Chavez de la categoria"
+    },
+    {
+      "id": "I3",
+      "nombre": "Cobertura del emparejamiento",
+      "formula": "pares de confianza alta / productos de Chavez de la categoria"
+    }
+  ],
+  "valores_indicadores": [
+    {
+      "categoria": "mama_bebe",
+      "I1_razon_precios_mediana": 1.0,
+      "I1_n_pares": 6,
+      "I2_pct_con_descuento": 66.0,
+      "I2_n_base": 50,
+      "I3_cobertura_emparejamiento_pct": 12.0,
+      "I3_n_productos_chavez": 50
+    },
+    {
+      "categoria": "medicamentos",
+      "I1_razon_precios_mediana": 1.1463414634146345,
+      "I1_n_pares": 1,
+      "I2_pct_con_descuento": 60.0,
+      "I2_n_base": 50,
+      "I3_cobertura_emparejamiento_pct": 2.0,
+      "I3_n_productos_chavez": 50
+    }
+  ],
+  "modelo": {
+    "nombre": "Random Forest",
+    "objetivo": "precio publicado (Bs)",
+    "metricas_prueba": [
+      {
+        "modelo": "Línea base",
+        "n": 81,
+        "MAE_Bs": 31.252,
+        "RMSE_Bs": 61.288,
+        "MdAPE_%": 49.746,
+        "dentro_±20%": 16.049,
+        "MAE_log": 0.668,
+        "R2_log": 0.681
+      },
+      {
+        "modelo": "Modelo: Random Forest",
+        "n": 81,
+        "MAE_Bs": 16.568,
+        "RMSE_Bs": 42.904,
+        "MdAPE_%": 30.906,
+        "dentro_±20%": 34.568,
+        "MAE_log": 0.369,
+        "R2_log": 0.887
+      }
+    ],
+    "n_prueba": 81,
+    "caso_individual_shap": {
+      "producto": "Primalac Ultimate 3 Formula Infantil X 400 Gr",
+      "real": 186.48,
+      "predicho": 244.11
+    }
+  },
+  "limitaciones": [
+    "Catalogo web en una fecha: no refleja precios en tienda ni inventario real",
+    "Emparejamiento de productos por similitud de nombre: requiere revision humana",
+    "Muestra pequena: las metricas son indicativas",
+    "unidades_publicadas no es inventario verificado",
+    "El modelo describe asociaciones; SHAP no demuestra causalidad"
+  ]
+}

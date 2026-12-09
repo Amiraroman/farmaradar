@@ -1,0 +1,16 @@
+﻿variable,shap_abs_medio
+tipo_precio_unitario,0.4211
+tipo_precio_envase,0.3631
+tipo_producto_medicamento,0.2168
+categoria_mama_bebe,0.1284
+categoria_medicamentos,0.1282
+tipo_producto_toallitas,0.0791
+n_palabras,0.0751
+largo_nombre,0.0734
+es_generico,0.0708
+forma_tableta,0.0555
+tipo_producto_formula_leche,0.0546
+tipo_producto_higiene,0.0527
+marca_GIUS,0.0526
+missingindicator_mg,0.0499
+mg,0.0478

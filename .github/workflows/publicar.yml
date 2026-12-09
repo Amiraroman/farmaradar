@@ -1,0 +1,52 @@
+name: Validar y publicar
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  ci:
+    name: CI - pruebas, validación y procesamiento
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Instalar dependencias
+        run: |
+          python src/versiones.py > versiones.txt
+          pip install -r requirements.txt -r versiones.txt
+      - name: Pruebas del validador
+        run: pytest -q
+      - name: Validar el lote
+        run: python src/validar.py datos/lote
+      - name: Procesar, aplicar el modelo y monitorear
+        run: python src/procesar.py
+      - uses: actions/upload-artifact@v7
+        with:
+          name: evidencias-${{ github.sha }}
+          path: _evidencias
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _sitio
+
+  cd:
+    name: CD - publicar en GitHub Pages
+    needs: ci
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v5

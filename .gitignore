@@ -1,0 +1,5 @@
+_sitio/
+_evidencias/
+__pycache__/
+.pytest_cache/
+versiones.txt

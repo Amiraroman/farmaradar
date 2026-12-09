@@ -1,0 +1,8 @@
+﻿categoria,tipo_precio,producto_chavez,producto_farmacorp,marca_chavez,marca_farmacorp,misma_marca,precio_chavez,precio_farmacorp,score_nombre,confianza,razon_precio,brecha_pct,revision_manual,nota
+mama_bebe,envase,Dulco Frozen Toallas Humedas X 100 Unidades,Toallitas Húmedas Dulco Frozen X 100 Unidades,DULCO,DULCO,True,17.28,23.2,97.7,alta,1.3425925925925926,34.25925925925925,si,Mismo producto
+mama_bebe,envase,Nan 1 Optipro X 1.1 Kg,Nan 1 Optipro X 1.1Kg,NAN,NAN,True,370.0,370.0,97.7,alta,1.0,0.0,si,
+mama_bebe,envase,Nan 2 Optipro X 400 Gr,Nan 2 Optipro X 400G,NAN,NAN,True,152.0,152.0,95.2,alta,1.0,0.0,si,
+mama_bebe,envase,Nan 1 Optipro X 400 Gr,Nan 1 Optipro X 400G,NAN,NAN,True,161.0,161.0,95.2,alta,1.0,0.0,si,
+mama_bebe,envase,Nan 2 Optipro X 1.1 Kg,Nan 2 Optipro X 1.1Kg,NAN,NAN,True,360.0,360.0,88.4,alta,1.0,0.0,si,
+mama_bebe,envase,Pañales Babu Talla Xg X 40 Unidades,Pañal Babu Pompiglos Talla Xg X 40 Unidades,BABU,BABU BY POMPIGLOS,True,90.7,91.6,87.2,alta,1.009922822491731,0.9922822491730932,si,Babu vs Babu by Pompiglos: confirmar misma linea en las paginas
+medicamentos,unitario,Ibuflamar P Ibuprofeno 400 Mg Y Paracetamol 500 Mg X Tableta,Ibuflamar P Ibuprofeno 400Mg Y Paracetamol 500Mg X Comprimido,INDOCO,IBUFLAMAR,True,2.05,2.35,76.0,alta,1.1463414634146345,14.634146341463428,si,"Misma marca, misma composicion; tableta=comprimido"
