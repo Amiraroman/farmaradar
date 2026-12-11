@@ -3,3 +3,5 @@ _evidencias/
 __pycache__/
 .pytest_cache/
 versiones.txt
+.venv/
+venv/

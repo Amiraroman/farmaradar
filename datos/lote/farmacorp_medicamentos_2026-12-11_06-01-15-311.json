@@ -17,7 +17,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.199Z"
+  "scrapedAt": "2026-12-11T06:00:52.069Z"
 },
 {
   "url": "https://farmacorp.com/products/07793640217985",
@@ -38,7 +38,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.200Z"
+  "scrapedAt": "2026-12-11T06:00:52.069Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215030356",
@@ -59,7 +59,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.200Z"
+  "scrapedAt": "2026-12-11T06:00:52.070Z"
 },
 {
   "url": "https://farmacorp.com/products/7703763279241",
@@ -75,12 +75,12 @@
   "brand": {
     "name": "AMARIA"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763279241_debd7906-6010-433d-b996-f412bc28b3c3.jpg?v=1796531685",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763279241_7486aa70-a680-4ba3-9031-859000130392.jpg?v=1796963624",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.200Z"
+  "scrapedAt": "2026-12-11T06:00:52.070Z"
 },
 {
   "url": "https://farmacorp.com/products/7703763687688",
@@ -101,7 +101,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.200Z"
+  "scrapedAt": "2026-12-11T06:00:52.070Z"
 },
 {
   "url": "https://farmacorp.com/products/745281",
@@ -122,7 +122,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.200Z"
+  "scrapedAt": "2026-12-11T06:00:52.070Z"
 },
 {
   "url": "https://farmacorp.com/products/7793640215523",
@@ -143,7 +143,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.200Z"
+  "scrapedAt": "2026-12-11T06:00:52.070Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215030318",
@@ -159,12 +159,12 @@
   "brand": {
     "name": "AMARIA"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215030318.jpg?v=1796531686",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215030318.jpg?v=1796963626",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.201Z"
+  "scrapedAt": "2026-12-11T06:00:52.070Z"
 },
 {
   "url": "https://farmacorp.com/products/7798032936086",
@@ -180,12 +180,12 @@
   "brand": {
     "name": "FABOGESIC"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7798032936086_e8640b48-8f7f-4810-a8f8-21e93df12bd4.jpg?v=1796532196",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7798032936086_1231fbf2-e019-47d9-bc2c-b15700ecdc06.jpg?v=1796964119",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.201Z"
+  "scrapedAt": "2026-12-11T06:00:52.070Z"
 },
 {
   "url": "https://farmacorp.com/products/7770108121671",
@@ -201,20 +201,20 @@
   "brand": {
     "name": "TYPIREC"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770108121671.jpg?v=1796532128",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770108121671.jpg?v=1796964051",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.201Z"
+  "scrapedAt": "2026-12-11T06:00:52.070Z"
 },
 {
   "url": "https://farmacorp.com/products/751261",
   "name": "Paracetamol 500Mg Generico X Tableta",
   "description": "Paracetamol 500mg. Analgesicos no narcoticos  antipireticos.",
   "offers": {
-    "price": 0.46,
-    "priceText": "0.46",
+    "price": 0.67,
+    "priceText": "0.67",
     "priceCurrency": null,
     "availability": null
   },
@@ -227,7 +227,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.201Z"
+  "scrapedAt": "2026-12-11T06:00:52.071Z"
 },
 {
   "url": "https://farmacorp.com/products/7703763501984",
@@ -243,12 +243,12 @@
   "brand": {
     "name": "DIVAFEN"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763501984.jpg?v=1796532074",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763501984.jpg?v=1796963995",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.202Z"
+  "scrapedAt": "2026-12-11T06:00:52.071Z"
 },
 {
   "url": "https://farmacorp.com/products/250937",
@@ -269,7 +269,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.202Z"
+  "scrapedAt": "2026-12-11T06:00:52.071Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215030325",
@@ -290,7 +290,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.202Z"
+  "scrapedAt": "2026-12-11T06:00:52.071Z"
 },
 {
   "url": "https://farmacorp.com/products/7798032935126",
@@ -311,7 +311,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.202Z"
+  "scrapedAt": "2026-12-11T06:00:52.071Z"
 },
 {
   "url": "https://farmacorp.com/products/7770101005930",
@@ -332,7 +332,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.202Z"
+  "scrapedAt": "2026-12-11T06:00:52.071Z"
 },
 {
   "url": "https://farmacorp.com/products/745202",
@@ -353,7 +353,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.202Z"
+  "scrapedAt": "2026-12-11T06:00:52.072Z"
 },
 {
   "url": "https://farmacorp.com/products/250337",
@@ -374,7 +374,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.203Z"
+  "scrapedAt": "2026-12-11T06:00:52.072Z"
 },
 {
   "url": "https://farmacorp.com/products/7703763802630",
@@ -390,12 +390,12 @@
   "brand": {
     "name": "MELOX-LETIC"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763802630.jpg?v=1796532073",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763802630.jpg?v=1796963996",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.203Z"
+  "scrapedAt": "2026-12-11T06:00:52.072Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215004487",
@@ -411,12 +411,12 @@
   "brand": {
     "name": "OMEPRAZOL"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215004487.jpg?v=1796616314",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215004487.jpg?v=1796961849",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.203Z"
+  "scrapedAt": "2026-12-11T06:00:52.072Z"
 },
 {
   "url": "https://farmacorp.com/products/745288",
@@ -432,12 +432,12 @@
   "brand": {
     "name": "METFORMINA"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/745288.jpg?v=1796531126",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/745288.jpg?v=1796963069",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.203Z"
+  "scrapedAt": "2026-12-11T06:00:52.072Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215030301",
@@ -458,7 +458,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.203Z"
+  "scrapedAt": "2026-12-11T06:00:52.072Z"
 },
 {
   "url": "https://farmacorp.com/products/120917",
@@ -479,7 +479,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.203Z"
+  "scrapedAt": "2026-12-11T06:00:52.072Z"
 },
 {
   "url": "https://farmacorp.com/products/7793640215479",
@@ -500,7 +500,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.203Z"
+  "scrapedAt": "2026-12-11T06:00:52.072Z"
 },
 {
   "url": "https://farmacorp.com/products/745320",
@@ -521,7 +521,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.203Z"
+  "scrapedAt": "2026-12-11T06:00:52.073Z"
 },
 {
   "url": "https://farmacorp.com/products/120916",
@@ -542,7 +542,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.203Z"
+  "scrapedAt": "2026-12-11T06:00:52.073Z"
 },
 {
   "url": "https://farmacorp.com/products/121820",
@@ -563,7 +563,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.204Z"
+  "scrapedAt": "2026-12-11T06:00:52.073Z"
 },
 {
   "url": "https://farmacorp.com/products/10181",
@@ -584,7 +584,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.204Z"
+  "scrapedAt": "2026-12-11T06:00:52.073Z"
 },
 {
   "url": "https://farmacorp.com/products/7770101006746",
@@ -605,7 +605,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.204Z"
+  "scrapedAt": "2026-12-11T06:00:52.073Z"
 },
 {
   "url": "https://farmacorp.com/products/7800007679895",
@@ -626,7 +626,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.204Z"
+  "scrapedAt": "2026-12-11T06:00:52.073Z"
 },
 {
   "url": "https://farmacorp.com/products/7770101007125",
@@ -647,7 +647,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.204Z"
+  "scrapedAt": "2026-12-11T06:00:52.073Z"
 },
 {
   "url": "https://farmacorp.com/products/7770105009149",
@@ -663,12 +663,12 @@
   "brand": {
     "name": "DIGESTAN"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770105009149.jpg?v=1761927966",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770105009149_68426c53-bdb1-49ff-8883-14deb09e7699.jpg?v=1796878351",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.204Z"
+  "scrapedAt": "2026-12-11T06:00:52.073Z"
 },
 {
   "url": "https://farmacorp.com/products/120246",
@@ -689,7 +689,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.204Z"
+  "scrapedAt": "2026-12-11T06:00:52.073Z"
 },
 {
   "url": "https://farmacorp.com/products/7703763995714",
@@ -705,12 +705,12 @@
   "brand": {
     "name": "OMEPRAZOL"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763995714.jpg?v=1796531663",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763995714.jpg?v=1796963603",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.204Z"
+  "scrapedAt": "2026-12-11T06:00:52.073Z"
 },
 {
   "url": "https://farmacorp.com/products/745314",
@@ -731,7 +731,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.205Z"
+  "scrapedAt": "2026-12-11T06:00:52.073Z"
 },
 {
   "url": "https://farmacorp.com/products/305357",
@@ -752,7 +752,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.205Z"
+  "scrapedAt": "2026-12-11T06:00:52.073Z"
 },
 {
   "url": "https://farmacorp.com/products/751259",
@@ -773,7 +773,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.205Z"
+  "scrapedAt": "2026-12-11T06:00:52.073Z"
 },
 {
   "url": "https://farmacorp.com/products/745040",
@@ -789,12 +789,12 @@
   "brand": {
     "name": "PARACETAMOL"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/745040_962ac641-2751-438f-9f4a-1fea00b977e5.jpg?v=1796530419",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/745040_69576814-d73c-4b5a-89d6-811a8ece75a1.jpg?v=1796962384",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.205Z"
+  "scrapedAt": "2026-12-11T06:00:52.074Z"
 },
 {
   "url": "https://farmacorp.com/products/281500",
@@ -815,7 +815,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.205Z"
+  "scrapedAt": "2026-12-11T06:00:52.074Z"
 },
 {
   "url": "https://farmacorp.com/products/745256",
@@ -836,7 +836,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.205Z"
+  "scrapedAt": "2026-12-11T06:00:52.074Z"
 },
 {
   "url": "https://farmacorp.com/products/7703763070237",
@@ -857,7 +857,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.205Z"
+  "scrapedAt": "2026-12-11T06:00:52.074Z"
 },
 {
   "url": "https://farmacorp.com/products/745255",
@@ -878,7 +878,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.205Z"
+  "scrapedAt": "2026-12-11T06:00:52.074Z"
 },
 {
   "url": "https://farmacorp.com/products/7840213261972",
@@ -899,7 +899,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.205Z"
+  "scrapedAt": "2026-12-11T06:00:52.074Z"
 },
 {
   "url": "https://farmacorp.com/products/7703763189090",
@@ -915,12 +915,12 @@
   "brand": {
     "name": "AMOXICILINA"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763189090.jpg?v=1796531660",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763189090.jpg?v=1796963599",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.206Z"
+  "scrapedAt": "2026-12-11T06:00:52.075Z"
 },
 {
   "url": "https://farmacorp.com/products/8902281096029",
@@ -936,12 +936,12 @@
   "brand": {
     "name": "IBUFLAMAR"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/8902281096029.jpg?v=1796531530",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/8902281096029.jpg?v=1796963461",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.206Z"
+  "scrapedAt": "2026-12-11T06:00:52.151Z"
 },
 {
   "url": "https://farmacorp.com/products/6221075124153",
@@ -962,7 +962,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.206Z"
+  "scrapedAt": "2026-12-11T06:00:52.151Z"
 },
 {
   "url": "https://farmacorp.com/products/7770102001931",
@@ -983,7 +983,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.206Z"
+  "scrapedAt": "2026-12-11T06:00:52.151Z"
 },
 {
   "url": "https://farmacorp.com/products/7770102004017",
@@ -1004,7 +1004,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.206Z"
+  "scrapedAt": "2026-12-11T06:00:52.151Z"
 },
 {
   "url": "https://farmacorp.com/products/7792183488562",
@@ -1025,7 +1025,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.206Z"
+  "scrapedAt": "2026-12-11T06:00:52.151Z"
 },
 {
   "url": "https://farmacorp.com/products/120738",
@@ -1046,15 +1046,15 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.206Z"
+  "scrapedAt": "2026-12-11T06:00:52.151Z"
 },
 {
   "url": "https://farmacorp.com/products/650240028731",
   "name": "Bio Electro X Comprimido",
   "description": "Auxiliar en el tratamiento del dolor de cabeza  migraña o jaqueca. también ayuda en el dolor de cabeza ocasional causado por insomnio  posterior a traumatismos o aquel que se presenta durante el resfiado común debido a su acción analgésica y antipirética.",
   "offers": {
-    "price": 3.28,
-    "priceText": "3.28",
+    "price": 3.08,
+    "priceText": "3.08",
     "priceCurrency": null,
     "availability": null
   },
@@ -1067,7 +1067,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.206Z"
+  "scrapedAt": "2026-12-11T06:00:52.151Z"
 },
 {
   "url": "https://farmacorp.com/products/120918",
@@ -1088,7 +1088,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.207Z"
+  "scrapedAt": "2026-12-11T06:00:52.151Z"
 },
 {
   "url": "https://farmacorp.com/products/7770102004000",
@@ -1109,7 +1109,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.207Z"
+  "scrapedAt": "2026-12-11T06:00:52.152Z"
 },
 {
   "url": "https://farmacorp.com/products/7770108267348",
@@ -1130,7 +1130,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.207Z"
+  "scrapedAt": "2026-12-11T06:00:52.152Z"
 },
 {
   "url": "https://farmacorp.com/products/8906104080325",
@@ -1151,7 +1151,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.207Z"
+  "scrapedAt": "2026-12-11T06:00:52.152Z"
 },
 {
   "url": "https://farmacorp.com/products/751084",
@@ -1172,7 +1172,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.207Z"
+  "scrapedAt": "2026-12-11T06:00:52.152Z"
 },
 {
   "url": "https://farmacorp.com/products/255701",
@@ -1193,7 +1193,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.207Z"
+  "scrapedAt": "2026-12-11T06:00:52.152Z"
 },
 {
   "url": "https://farmacorp.com/products/120850",
@@ -1214,7 +1214,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.207Z"
+  "scrapedAt": "2026-12-11T06:00:52.152Z"
 },
 {
   "url": "https://farmacorp.com/products/745360",
@@ -1235,15 +1235,15 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.207Z"
+  "scrapedAt": "2026-12-11T06:00:52.152Z"
 },
 {
   "url": "https://farmacorp.com/products/7770102000255",
   "name": "Glemaz Met 4Mg Glimepirida Y 1000Mg Metformina Clorhidrato X Tableta",
   "description": "Glimepirida 4mg-metformina clorhidrato 1000mg- . Antidiabeticos orales.",
   "offers": {
-    "price": 11.63,
-    "priceText": "11.63",
+    "price": 12.51,
+    "priceText": "12.51",
     "priceCurrency": null,
     "availability": null
   },
@@ -1256,7 +1256,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.207Z"
+  "scrapedAt": "2026-12-11T06:00:52.152Z"
 },
 {
   "url": "https://farmacorp.com/products/7730698007168",
@@ -1277,7 +1277,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.207Z"
+  "scrapedAt": "2026-12-11T06:00:52.152Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215496855",
@@ -1293,12 +1293,12 @@
   "brand": {
     "name": "CIPROFLOXACINA"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215496855.jpg?v=1796530525",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215496855.jpg?v=1796962481",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.208Z"
+  "scrapedAt": "2026-12-11T06:00:52.152Z"
 },
 {
   "url": "https://farmacorp.com/products/7804918410714",
@@ -1319,7 +1319,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.208Z"
+  "scrapedAt": "2026-12-11T06:00:52.152Z"
 },
 {
   "url": "https://farmacorp.com/products/7703763270620",
@@ -1335,12 +1335,12 @@
   "brand": {
     "name": "IBUPROFENO"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763270620.jpg?v=1796531662",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763270620.jpg?v=1796963602",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.208Z"
+  "scrapedAt": "2026-12-11T06:00:52.152Z"
 },
 {
   "url": "https://farmacorp.com/products/18023",
@@ -1361,7 +1361,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.208Z"
+  "scrapedAt": "2026-12-11T06:00:52.152Z"
 },
 {
   "url": "https://farmacorp.com/products/255685",
@@ -1382,7 +1382,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.208Z"
+  "scrapedAt": "2026-12-11T06:00:52.152Z"
 },
 {
   "url": "https://farmacorp.com/products/7800063910284",
@@ -1403,7 +1403,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.209Z"
+  "scrapedAt": "2026-12-11T06:00:52.152Z"
 },
 {
   "url": "https://farmacorp.com/products/370061",
@@ -1424,7 +1424,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.209Z"
+  "scrapedAt": "2026-12-11T06:00:52.152Z"
 },
 {
   "url": "https://farmacorp.com/products/121822",
@@ -1445,7 +1445,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.209Z"
+  "scrapedAt": "2026-12-11T06:00:52.153Z"
 },
 {
   "url": "https://farmacorp.com/products/751191",
@@ -1466,7 +1466,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.209Z"
+  "scrapedAt": "2026-12-11T06:00:52.154Z"
 },
 {
   "url": "https://farmacorp.com/products/740405",
@@ -1487,7 +1487,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.209Z"
+  "scrapedAt": "2026-12-11T06:00:52.251Z"
 },
 {
   "url": "https://farmacorp.com/products/7703763270637",
@@ -1503,12 +1503,12 @@
   "brand": {
     "name": "IBUPROFENO"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763270637.jpg?v=1796531662",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763270637.jpg?v=1796963602",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.209Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/7798032935096",
@@ -1524,12 +1524,12 @@
   "brand": {
     "name": "FABOGESIC"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7798032935096_73fbb748-09ff-4892-b1fe-187f406007cb.jpg?v=1796532074",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7798032935096_efb29e37-65ce-41d7-b973-cdec1ace0eea.jpg?v=1796963996",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.209Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/7770101007873",
@@ -1550,7 +1550,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.209Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/7770109040360",
@@ -1566,12 +1566,12 @@
   "brand": {
     "name": "ANTIGRIPAL"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770109040360.jpg?v=1796616227",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770109040360.jpg?v=1796961777",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.210Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/207030",
@@ -1592,7 +1592,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.210Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/121823",
@@ -1613,7 +1613,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.210Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/rowa-00007",
@@ -1634,7 +1634,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.210Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/7800004506194",
@@ -1655,7 +1655,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.210Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/121622",
@@ -1676,7 +1676,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.210Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/751064",
@@ -1697,7 +1697,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.210Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/250846",
@@ -1718,7 +1718,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.210Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/7775110090861",
@@ -1734,12 +1734,12 @@
   "brand": {
     "name": "BACTERZIM"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7775110090861.jpg?v=1796616434",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7775110090861.jpg?v=1796961940",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.210Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/bayer-00004",
@@ -1760,7 +1760,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.210Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/125075",
@@ -1781,7 +1781,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.210Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/745094",
@@ -1802,7 +1802,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.211Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/125067",
@@ -1823,7 +1823,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.211Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/210085",
@@ -1844,7 +1844,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.211Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/bayer-02285",
@@ -1865,7 +1865,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.211Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/7770102000781",
@@ -1886,7 +1886,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.211Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/171711",
@@ -1907,7 +1907,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.211Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/7775110091110",
@@ -1923,12 +1923,12 @@
   "brand": {
     "name": "GLINESS"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7775110091110.jpg?v=1796531090",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7775110091110.jpg?v=1796963033",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.211Z"
+  "scrapedAt": "2026-12-11T06:00:52.252Z"
 },
 {
   "url": "https://farmacorp.com/products/1060766",
@@ -1944,12 +1944,12 @@
   "brand": {
     "name": "FARMACORP"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/1060766.jpg?v=1796531744",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/1060766.jpg?v=1796963682",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.211Z"
+  "scrapedAt": "2026-12-11T06:00:52.253Z"
 },
 {
   "url": "https://farmacorp.com/products/745254",
@@ -1970,7 +1970,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.211Z"
+  "scrapedAt": "2026-12-11T06:00:52.253Z"
 },
 {
   "url": "https://farmacorp.com/products/129779",
@@ -1991,7 +1991,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.211Z"
+  "scrapedAt": "2026-12-11T06:00:52.253Z"
 },
 {
   "url": "https://farmacorp.com/products/7770102003973",
@@ -2012,7 +2012,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.211Z"
+  "scrapedAt": "2026-12-11T06:00:52.253Z"
 },
 {
   "url": "https://farmacorp.com/products/745210",
@@ -2033,7 +2033,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.211Z"
+  "scrapedAt": "2026-12-11T06:00:52.253Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215005699",
@@ -2054,7 +2054,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.212Z"
+  "scrapedAt": "2026-12-11T06:00:52.254Z"
 },
 {
   "url": "https://farmacorp.com/products/751178",
@@ -2075,7 +2075,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.212Z"
+  "scrapedAt": "2026-12-11T06:00:52.254Z"
 },
 {
   "url": "https://farmacorp.com/products/7770102000477",
@@ -2096,7 +2096,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.212Z"
+  "scrapedAt": "2026-12-11T06:00:52.254Z"
 },
 {
   "url": "https://farmacorp.com/products/745071",
@@ -2117,7 +2117,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.212Z"
+  "scrapedAt": "2026-12-11T06:00:52.254Z"
 },
 {
   "url": "https://farmacorp.com/products/191146",
@@ -2138,7 +2138,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.212Z"
+  "scrapedAt": "2026-12-11T06:00:52.254Z"
 },
 {
   "url": "https://farmacorp.com/products/250219",
@@ -2159,7 +2159,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.213Z"
+  "scrapedAt": "2026-12-11T06:00:52.254Z"
 },
 {
   "url": "https://farmacorp.com/products/250111",
@@ -2180,7 +2180,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.214Z"
+  "scrapedAt": "2026-12-11T06:00:52.254Z"
 },
 {
   "url": "https://farmacorp.com/products/250110",
@@ -2201,7 +2201,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.214Z"
+  "scrapedAt": "2026-12-11T06:00:52.254Z"
 },
 {
   "url": "https://farmacorp.com/products/120500",
@@ -2222,7 +2222,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.217Z"
+  "scrapedAt": "2026-12-11T06:00:52.254Z"
 },
 {
   "url": "https://farmacorp.com/products/7792183487961",
@@ -2243,7 +2243,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.218Z"
+  "scrapedAt": "2026-12-11T06:00:52.254Z"
 },
 {
   "url": "https://farmacorp.com/products/7770101009891",
@@ -2264,7 +2264,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.218Z"
+  "scrapedAt": "2026-12-11T06:00:52.254Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215030240",
@@ -2285,7 +2285,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.218Z"
+  "scrapedAt": "2026-12-11T06:00:52.254Z"
 },
 {
   "url": "https://farmacorp.com/products/7798032932514",
@@ -2306,7 +2306,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.218Z"
+  "scrapedAt": "2026-12-11T06:00:52.254Z"
 },
 {
   "url": "https://farmacorp.com/products/7800007806222",
@@ -2327,7 +2327,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.218Z"
+  "scrapedAt": "2026-12-11T06:00:52.254Z"
 },
 {
   "url": "https://farmacorp.com/products/751327",
@@ -2348,7 +2348,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.218Z"
+  "scrapedAt": "2026-12-11T06:00:52.254Z"
 },
 {
   "url": "https://farmacorp.com/products/7703763766727",
@@ -2364,12 +2364,12 @@
   "brand": {
     "name": "TEMPDOL-LETIC"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763766727.jpg?v=1796531698",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763766727.jpg?v=1796963637",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.218Z"
+  "scrapedAt": "2026-12-11T06:00:52.254Z"
 },
 {
   "url": "https://farmacorp.com/products/7703763664603",
@@ -2385,12 +2385,12 @@
   "brand": {
     "name": "AMARIA"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763664603.jpg?v=1796531685",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763664603.jpg?v=1796963625",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.218Z"
+  "scrapedAt": "2026-12-11T06:00:52.254Z"
 },
 {
   "url": "https://farmacorp.com/products/751048",
@@ -2411,7 +2411,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.218Z"
+  "scrapedAt": "2026-12-11T06:00:52.254Z"
 },
 {
   "url": "https://farmacorp.com/products/7770101006678",
@@ -2432,7 +2432,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.218Z"
+  "scrapedAt": "2026-12-11T06:00:52.254Z"
 },
 {
   "url": "https://farmacorp.com/products/7840199087610",
@@ -2453,7 +2453,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.218Z"
+  "scrapedAt": "2026-12-11T06:00:52.255Z"
 },
 {
   "url": "https://farmacorp.com/products/190636",
@@ -2474,7 +2474,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.218Z"
+  "scrapedAt": "2026-12-11T06:00:52.255Z"
 },
 {
   "url": "https://farmacorp.com/products/7501298222943",
@@ -2495,7 +2495,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.219Z"
+  "scrapedAt": "2026-12-11T06:00:52.255Z"
 },
 {
   "url": "https://farmacorp.com/products/751039",
@@ -2516,7 +2516,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.219Z"
+  "scrapedAt": "2026-12-11T06:00:52.255Z"
 },
 {
   "url": "https://farmacorp.com/products/7703763995783",
@@ -2532,12 +2532,12 @@
   "brand": {
     "name": "OMEPRAZOL"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763995783.jpg?v=1796531663",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763995783.jpg?v=1796963603",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.219Z"
+  "scrapedAt": "2026-12-11T06:00:52.352Z"
 },
 {
   "url": "https://farmacorp.com/products/7770108268673",
@@ -2558,7 +2558,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.219Z"
+  "scrapedAt": "2026-12-11T06:00:52.352Z"
 },
 {
   "url": "https://farmacorp.com/products/7770108751243",
@@ -2579,7 +2579,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.219Z"
+  "scrapedAt": "2026-12-11T06:00:52.352Z"
 },
 {
   "url": "https://farmacorp.com/products/7501298222950",
@@ -2600,7 +2600,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.219Z"
+  "scrapedAt": "2026-12-11T06:00:52.352Z"
 },
 {
   "url": "https://farmacorp.com/products/38719",
@@ -2621,7 +2621,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.219Z"
+  "scrapedAt": "2026-12-11T06:00:52.352Z"
 },
 {
   "url": "https://farmacorp.com/products/7770108084853",
@@ -2642,7 +2642,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.219Z"
+  "scrapedAt": "2026-12-11T06:00:52.352Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215009147",
@@ -2658,12 +2658,12 @@
   "brand": {
     "name": "DOXICICLINA"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215009147.jpg?v=1796531044",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215009147.jpg?v=1796962984",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.219Z"
+  "scrapedAt": "2026-12-11T06:00:52.352Z"
 },
 {
   "url": "https://farmacorp.com/products/7703763190027",
@@ -2684,7 +2684,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.219Z"
+  "scrapedAt": "2026-12-11T06:00:52.352Z"
 },
 {
   "url": "https://farmacorp.com/products/7800007759221",
@@ -2705,7 +2705,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.219Z"
+  "scrapedAt": "2026-12-11T06:00:52.352Z"
 },
 {
   "url": "https://farmacorp.com/products/255691",
@@ -2726,7 +2726,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.220Z"
+  "scrapedAt": "2026-12-11T06:00:52.352Z"
 },
 {
   "url": "https://farmacorp.com/products/7770102003683",
@@ -2747,7 +2747,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.220Z"
+  "scrapedAt": "2026-12-11T06:00:52.352Z"
 },
 {
   "url": "https://farmacorp.com/products/7770108082446",
@@ -2768,7 +2768,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.220Z"
+  "scrapedAt": "2026-12-11T06:00:52.352Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215003770",
@@ -2784,12 +2784,12 @@
   "brand": {
     "name": "PREDNISONA"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215003770.jpg?v=1796531081",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215003770.jpg?v=1796963024",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.220Z"
+  "scrapedAt": "2026-12-11T06:00:52.352Z"
 },
 {
   "url": "https://farmacorp.com/products/210466",
@@ -2805,12 +2805,12 @@
   "brand": {
     "name": "MIGRADOLALGIAL"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/210466.jpg?v=1796530658",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/210466.jpg?v=1796962602",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.220Z"
+  "scrapedAt": "2026-12-11T06:00:52.352Z"
 },
 {
   "url": "https://farmacorp.com/products/metrocaps-00009",
@@ -2831,7 +2831,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.220Z"
+  "scrapedAt": "2026-12-11T06:00:52.352Z"
 },
 {
   "url": "https://farmacorp.com/products/751291",
@@ -2852,7 +2852,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.220Z"
+  "scrapedAt": "2026-12-11T06:00:52.352Z"
 },
 {
   "url": "https://farmacorp.com/products/191222",
@@ -2873,7 +2873,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.220Z"
+  "scrapedAt": "2026-12-11T06:00:52.352Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215010310",
@@ -2889,12 +2889,12 @@
   "brand": {
     "name": "MELOXICAM"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215010310.jpg?v=1796531082",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215010310.jpg?v=1796963025",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.220Z"
+  "scrapedAt": "2026-12-11T06:00:52.352Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215025086",
@@ -2915,7 +2915,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.220Z"
+  "scrapedAt": "2026-12-11T06:00:52.353Z"
 },
 {
   "url": "https://farmacorp.com/products/250381",
@@ -2936,7 +2936,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.220Z"
+  "scrapedAt": "2026-12-11T06:00:52.353Z"
 },
 {
   "url": "https://farmacorp.com/products/7770102004024",
@@ -2957,7 +2957,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.221Z"
+  "scrapedAt": "2026-12-11T06:00:52.353Z"
 },
 {
   "url": "https://farmacorp.com/products/7703153018375",
@@ -2978,7 +2978,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.221Z"
+  "scrapedAt": "2026-12-11T06:00:52.353Z"
 },
 {
   "url": "https://farmacorp.com/products/198028",
@@ -2999,7 +2999,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.221Z"
+  "scrapedAt": "2026-12-11T06:00:52.353Z"
 },
 {
   "url": "https://farmacorp.com/products/280391",
@@ -3020,7 +3020,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.221Z"
+  "scrapedAt": "2026-12-11T06:00:52.353Z"
 },
 {
   "url": "https://farmacorp.com/products/250869",
@@ -3041,7 +3041,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.221Z"
+  "scrapedAt": "2026-12-11T06:00:52.353Z"
 },
 {
   "url": "https://farmacorp.com/products/255704",
@@ -3062,7 +3062,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.221Z"
+  "scrapedAt": "2026-12-11T06:00:52.354Z"
 },
 {
   "url": "https://farmacorp.com/products/10601",
@@ -3083,7 +3083,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.221Z"
+  "scrapedAt": "2026-12-11T06:00:52.354Z"
 },
 {
   "url": "https://farmacorp.com/products/8906059450143",
@@ -3104,7 +3104,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.221Z"
+  "scrapedAt": "2026-12-11T06:00:52.354Z"
 },
 {
   "url": "https://farmacorp.com/products/199652",
@@ -3125,7 +3125,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.221Z"
+  "scrapedAt": "2026-12-11T06:00:52.354Z"
 },
 {
   "url": "https://farmacorp.com/products/bag-25-0005",
@@ -3146,7 +3146,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.221Z"
+  "scrapedAt": "2026-12-11T06:00:52.354Z"
 },
 {
   "url": "https://farmacorp.com/products/7770102001689",
@@ -3167,7 +3167,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.221Z"
+  "scrapedAt": "2026-12-11T06:00:52.354Z"
 },
 {
   "url": "https://farmacorp.com/products/7770102003201",
@@ -3188,7 +3188,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.222Z"
+  "scrapedAt": "2026-12-11T06:00:52.354Z"
 },
 {
   "url": "https://farmacorp.com/products/7770108750482",
@@ -3209,7 +3209,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.222Z"
+  "scrapedAt": "2026-12-11T06:00:52.354Z"
 },
 {
   "url": "https://farmacorp.com/products/751143",
@@ -3230,7 +3230,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.222Z"
+  "scrapedAt": "2026-12-11T06:00:52.354Z"
 },
 {
   "url": "https://farmacorp.com/products/7770102001597",
@@ -3251,7 +3251,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.222Z"
+  "scrapedAt": "2026-12-11T06:00:52.354Z"
 },
 {
   "url": "https://farmacorp.com/products/751144",
@@ -3272,7 +3272,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.222Z"
+  "scrapedAt": "2026-12-11T06:00:52.354Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215028421",
@@ -3293,7 +3293,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.222Z"
+  "scrapedAt": "2026-12-11T06:00:52.354Z"
 },
 {
   "url": "https://farmacorp.com/products/745137",
@@ -3314,7 +3314,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.222Z"
+  "scrapedAt": "2026-12-11T06:00:52.354Z"
 },
 {
   "url": "https://farmacorp.com/products/260764",
@@ -3335,7 +3335,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.222Z"
+  "scrapedAt": "2026-12-11T06:00:52.354Z"
 },
 {
   "url": "https://farmacorp.com/products/1060736",
@@ -3356,7 +3356,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.222Z"
+  "scrapedAt": "2026-12-11T06:00:52.354Z"
 },
 {
   "url": "https://farmacorp.com/products/7792183487329",
@@ -3377,7 +3377,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.222Z"
+  "scrapedAt": "2026-12-11T06:00:52.355Z"
 },
 {
   "url": "https://farmacorp.com/products/7840213254028",
@@ -3398,7 +3398,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.222Z"
+  "scrapedAt": "2026-12-11T06:00:52.355Z"
 },
 {
   "url": "https://farmacorp.com/products/7770102004130",
@@ -3414,12 +3414,12 @@
   "brand": {
     "name": "REFRIANEX"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770102004130.jpg?v=1796531058",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770102004130.jpg?v=1796962998",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.223Z"
+  "scrapedAt": "2026-12-11T06:00:52.355Z"
 },
 {
   "url": "https://farmacorp.com/products/7730979095310",
@@ -3440,7 +3440,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.223Z"
+  "scrapedAt": "2026-12-11T06:00:52.355Z"
 },
 {
   "url": "https://farmacorp.com/products/7730969300073",
@@ -3461,7 +3461,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.223Z"
+  "scrapedAt": "2026-12-11T06:00:52.355Z"
 },
 {
   "url": "https://farmacorp.com/products/7841141003450",
@@ -3482,7 +3482,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.223Z"
+  "scrapedAt": "2026-12-11T06:00:52.355Z"
 },
 {
   "url": "https://farmacorp.com/products/7770108302049",
@@ -3503,7 +3503,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.223Z"
+  "scrapedAt": "2026-12-11T06:00:52.355Z"
 },
 {
   "url": "https://farmacorp.com/products/7770108084860",
@@ -3524,7 +3524,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.223Z"
+  "scrapedAt": "2026-12-11T06:00:52.355Z"
 },
 {
   "url": "https://farmacorp.com/products/7770102001498",
@@ -3545,7 +3545,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.223Z"
+  "scrapedAt": "2026-12-11T06:00:52.355Z"
 },
 {
   "url": "https://farmacorp.com/products/21141",
@@ -3566,7 +3566,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.223Z"
+  "scrapedAt": "2026-12-11T06:00:52.355Z"
 },
 {
   "url": "https://farmacorp.com/products/321621",
@@ -3587,7 +3587,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.223Z"
+  "scrapedAt": "2026-12-11T06:00:52.355Z"
 },
 {
   "url": "https://farmacorp.com/products/7703763282470",
@@ -3603,12 +3603,12 @@
   "brand": {
     "name": "CARVEDILOL"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763282470.jpg?v=1796531660",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763282470.jpg?v=1796963600",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.224Z"
+  "scrapedAt": "2026-12-11T06:00:52.451Z"
 },
 {
   "url": "https://farmacorp.com/products/255684",
@@ -3629,7 +3629,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.224Z"
+  "scrapedAt": "2026-12-11T06:00:52.451Z"
 },
 {
   "url": "https://farmacorp.com/products/7770102001672",
@@ -3650,7 +3650,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.224Z"
+  "scrapedAt": "2026-12-11T06:00:52.451Z"
 },
 {
   "url": "https://farmacorp.com/products/7730698020037",
@@ -3666,12 +3666,12 @@
   "brand": {
     "name": "DROXIQUINA"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7730698020037.jpg?v=1796531729",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7730698020037.jpg?v=1796963668",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.224Z"
+  "scrapedAt": "2026-12-11T06:00:52.452Z"
 },
 {
   "url": "https://farmacorp.com/products/320510",
@@ -3692,7 +3692,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.224Z"
+  "scrapedAt": "2026-12-11T06:00:52.452Z"
 },
 {
   "url": "https://farmacorp.com/products/7703763480227",
@@ -3713,7 +3713,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.224Z"
+  "scrapedAt": "2026-12-11T06:00:52.452Z"
 },
 {
   "url": "https://farmacorp.com/products/7703763386277",
@@ -3729,12 +3729,12 @@
   "brand": {
     "name": "CARVEDILOL"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763386277.jpg?v=1796531661",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763386277.jpg?v=1796963601",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.224Z"
+  "scrapedAt": "2026-12-11T06:00:52.452Z"
 },
 {
   "url": "https://farmacorp.com/products/106112",
@@ -3755,7 +3755,28 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.224Z"
+  "scrapedAt": "2026-12-11T06:00:52.452Z"
+},
+{
+  "url": "https://farmacorp.com/products/751140",
+  "name": "Dexametasona 8Mg Y 2Ml Generico X Ampolla",
+  "description": "Dexametasona 8mg. Corticosteroides via general.",
+  "offers": {
+    "price": 5.9,
+    "priceText": "5.90",
+    "priceCurrency": null,
+    "availability": null
+  },
+  "gtin": null,
+  "brand": {
+    "name": "DEXAMETASONA"
+  },
+  "image": null,
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:00:52.452Z"
 },
 {
   "url": "https://farmacorp.com/products/631825",
@@ -3776,7 +3797,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.224Z"
+  "scrapedAt": "2026-12-11T06:00:52.452Z"
 },
 {
   "url": "https://farmacorp.com/products/7770102003010",
@@ -3792,12 +3813,12 @@
   "brand": {
     "name": "CLOFEXAN"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770102003010.jpg?v=1796531092",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770102003010.jpg?v=1796963036",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.225Z"
+  "scrapedAt": "2026-12-11T06:00:52.452Z"
 },
 {
   "url": "https://farmacorp.com/products/7770108267805",
@@ -3818,7 +3839,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.225Z"
+  "scrapedAt": "2026-12-11T06:00:52.452Z"
 },
 {
   "url": "https://farmacorp.com/products/7770102003638",
@@ -3839,7 +3860,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.225Z"
+  "scrapedAt": "2026-12-11T06:00:52.452Z"
 },
 {
   "url": "https://farmacorp.com/products/751189",
@@ -3860,7 +3881,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.225Z"
+  "scrapedAt": "2026-12-11T06:00:52.452Z"
 },
 {
   "url": "https://farmacorp.com/products/7800060149151",
@@ -3881,7 +3902,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.225Z"
+  "scrapedAt": "2026-12-11T06:00:52.452Z"
 },
 {
   "url": "https://farmacorp.com/products/129860",
@@ -3902,7 +3923,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.225Z"
+  "scrapedAt": "2026-12-11T06:00:52.452Z"
 },
 {
   "url": "https://farmacorp.com/products/107020",
@@ -3918,12 +3939,12 @@
   "brand": {
     "name": "FARMACORP"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/107020.jpg?v=1796531742",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/107020.jpg?v=1796963680",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.225Z"
+  "scrapedAt": "2026-12-11T06:00:52.453Z"
 },
 {
   "url": "https://farmacorp.com/products/745131",
@@ -3944,7 +3965,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.225Z"
+  "scrapedAt": "2026-12-11T06:00:52.453Z"
 },
 {
   "url": "https://farmacorp.com/products/7770102001849",
@@ -3960,12 +3981,12 @@
   "brand": {
     "name": "ULCOZOL"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770102001849.jpg?v=1796531243",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770102001849.jpg?v=1796963186",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.225Z"
+  "scrapedAt": "2026-12-11T06:00:52.453Z"
 },
 {
   "url": "https://farmacorp.com/products/8906044590038",
@@ -3986,7 +4007,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.225Z"
+  "scrapedAt": "2026-12-11T06:00:52.453Z"
 },
 {
   "url": "https://farmacorp.com/products/7730381003163",
@@ -4007,7 +4028,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.226Z"
+  "scrapedAt": "2026-12-11T06:00:52.453Z"
 },
 {
   "url": "https://farmacorp.com/products/7730969308710",
@@ -4023,12 +4044,12 @@
   "brand": {
     "name": "DAPAGLICIN"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7730969308710.jpg?v=1796616356",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7730969308710.jpg?v=1796961885",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.226Z"
+  "scrapedAt": "2026-12-11T06:00:52.453Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215007815",
@@ -4049,7 +4070,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.226Z"
+  "scrapedAt": "2026-12-11T06:00:52.453Z"
 },
 {
   "url": "https://farmacorp.com/products/8906003879693",
@@ -4070,7 +4091,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.226Z"
+  "scrapedAt": "2026-12-11T06:00:52.453Z"
 },
 {
   "url": "https://farmacorp.com/products/289063",
@@ -4091,7 +4112,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.226Z"
+  "scrapedAt": "2026-12-11T06:00:52.453Z"
 },
 {
   "url": "https://farmacorp.com/products/18027",
@@ -4112,7 +4133,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.226Z"
+  "scrapedAt": "2026-12-11T06:00:52.454Z"
 },
 {
   "url": "https://farmacorp.com/products/745124",
@@ -4128,12 +4149,12 @@
   "brand": {
     "name": "AMLODIPINO"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/745124.jpg?v=1796531126",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/745124.jpg?v=1796963070",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.226Z"
+  "scrapedAt": "2026-12-11T06:00:52.454Z"
 },
 {
   "url": "https://farmacorp.com/products/7770102004093",
@@ -4154,7 +4175,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.226Z"
+  "scrapedAt": "2026-12-11T06:00:52.454Z"
 },
 {
   "url": "https://farmacorp.com/products/7771011351636",
@@ -4170,12 +4191,12 @@
   "brand": {
     "name": "ACTICAP"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7771011351636.jpg?v=1796531095",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7771011351636.jpg?v=1796963039",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.226Z"
+  "scrapedAt": "2026-12-11T06:00:52.454Z"
 },
 {
   "url": "https://farmacorp.com/products/356233",
@@ -4196,7 +4217,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.226Z"
+  "scrapedAt": "2026-12-11T06:00:52.454Z"
 },
 {
   "url": "https://farmacorp.com/products/7792183488579",
@@ -4217,7 +4238,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.226Z"
+  "scrapedAt": "2026-12-11T06:00:52.454Z"
 },
 {
   "url": "https://farmacorp.com/products/250942",
@@ -4238,7 +4259,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.226Z"
+  "scrapedAt": "2026-12-11T06:00:52.454Z"
 },
 {
   "url": "https://farmacorp.com/products/4104480705137",
@@ -4254,12 +4275,12 @@
   "brand": {
     "name": "ABRILAR"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/4104480705137.jpg?v=1796532118",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/4104480705137.jpg?v=1796964042",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.227Z"
+  "scrapedAt": "2026-12-11T06:00:52.454Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215004609",
@@ -4275,12 +4296,12 @@
   "brand": {
     "name": "AMOXICILINA"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215004609.jpg?v=1796531077",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215004609.jpg?v=1796963021",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.227Z"
+  "scrapedAt": "2026-12-11T06:00:52.454Z"
 },
 {
   "url": "https://farmacorp.com/products/7841141003443",
@@ -4301,7 +4322,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.227Z"
+  "scrapedAt": "2026-12-11T06:00:52.455Z"
 },
 {
   "url": "https://farmacorp.com/products/7800028001620",
@@ -4322,7 +4343,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.227Z"
+  "scrapedAt": "2026-12-11T06:00:52.455Z"
 },
 {
   "url": "https://farmacorp.com/products/747922",
@@ -4343,7 +4364,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.227Z"
+  "scrapedAt": "2026-12-11T06:00:52.455Z"
 },
 {
   "url": "https://farmacorp.com/products/0737186592295",
@@ -4359,12 +4380,12 @@
   "brand": {
     "name": "TANCINA"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/0737186592295.jpg?v=1796616109",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/0737186592295.jpg?v=1796961690",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.227Z"
+  "scrapedAt": "2026-12-11T06:00:52.455Z"
 },
 {
   "url": "https://farmacorp.com/products/255692",
@@ -4385,7 +4406,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.227Z"
+  "scrapedAt": "2026-12-11T06:00:52.455Z"
 },
 {
   "url": "https://farmacorp.com/products/7730979090933",
@@ -4406,7 +4427,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.227Z"
+  "scrapedAt": "2026-12-11T06:00:52.455Z"
 },
 {
   "url": "https://farmacorp.com/products/7770108751687",
@@ -4427,7 +4448,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.227Z"
+  "scrapedAt": "2026-12-11T06:00:52.455Z"
 },
 {
   "url": "https://farmacorp.com/products/7841141003474",
@@ -4448,7 +4469,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.228Z"
+  "scrapedAt": "2026-12-11T06:00:52.455Z"
 },
 {
   "url": "https://farmacorp.com/products/3590763",
@@ -4464,12 +4485,12 @@
   "brand": {
     "name": "METILDOPA"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/3590763.jpg?v=1796530970",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/3590763.jpg?v=1796962897",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.228Z"
+  "scrapedAt": "2026-12-11T06:00:52.455Z"
 },
 {
   "url": "https://farmacorp.com/products/751067",
@@ -4490,7 +4511,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.228Z"
+  "scrapedAt": "2026-12-11T06:00:52.455Z"
 },
 {
   "url": "https://farmacorp.com/products/745422",
@@ -4511,7 +4532,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.228Z"
+  "scrapedAt": "2026-12-11T06:00:52.455Z"
 },
 {
   "url": "https://farmacorp.com/products/747871",
@@ -4532,7 +4553,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.228Z"
+  "scrapedAt": "2026-12-11T06:00:52.455Z"
 },
 {
   "url": "https://farmacorp.com/products/106119",
@@ -4553,7 +4574,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.228Z"
+  "scrapedAt": "2026-12-11T06:00:52.455Z"
 },
 {
   "url": "https://farmacorp.com/products/7800060148697",
@@ -4574,7 +4595,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.229Z"
+  "scrapedAt": "2026-12-11T06:00:52.455Z"
 },
 {
   "url": "https://farmacorp.com/products/745227",
@@ -4595,7 +4616,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.229Z"
+  "scrapedAt": "2026-12-11T06:00:52.455Z"
 },
 {
   "url": "https://farmacorp.com/products/7800060416451",
@@ -4616,7 +4637,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.229Z"
+  "scrapedAt": "2026-12-11T06:00:52.455Z"
 },
 {
   "url": "https://farmacorp.com/products/7770108751762",
@@ -4632,12 +4653,12 @@
   "brand": {
     "name": "DIGESTAN"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770108751762.jpg?v=1769026359",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770108751762_120d6f07-6942-4e47-9045-ef4dac79d5d1.jpg?v=1796964202",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.230Z"
+  "scrapedAt": "2026-12-11T06:00:52.551Z"
 },
 {
   "url": "https://farmacorp.com/products/7770108751410",
@@ -4653,12 +4674,12 @@
   "brand": {
     "name": "DIGESTAN"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770108751410.jpg?v=1754057818",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770108751410_7a7eb066-78ff-496a-88ed-eb33820eb0f8.jpg?v=1796964202",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.230Z"
+  "scrapedAt": "2026-12-11T06:00:52.552Z"
 },
 {
   "url": "https://farmacorp.com/products/7800063003559",
@@ -4674,12 +4695,12 @@
   "brand": {
     "name": "TRAMADOL"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7800063003559.jpg?v=1796531087",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7800063003559.jpg?v=1796963030",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.230Z"
+  "scrapedAt": "2026-12-11T06:00:52.552Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215026250",
@@ -4700,7 +4721,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.233Z"
+  "scrapedAt": "2026-12-11T06:00:52.552Z"
 },
 {
   "url": "https://farmacorp.com/products/280132",
@@ -4721,7 +4742,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.234Z"
+  "scrapedAt": "2026-12-11T06:00:52.552Z"
 },
 {
   "url": "https://farmacorp.com/products/7800060416376",
@@ -4737,12 +4758,12 @@
   "brand": {
     "name": "SAVAL"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7800060416376_363c3897-2d7a-43c4-b742-e6aea0ad096a.jpg?v=1796531814",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7800060416376_7f6eefea-5977-4623-94eb-f187b335bc68.jpg?v=1796963749",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.234Z"
+  "scrapedAt": "2026-12-11T06:00:52.552Z"
 },
 {
   "url": "https://farmacorp.com/products/120737",
@@ -4763,7 +4784,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.234Z"
+  "scrapedAt": "2026-12-11T06:00:52.552Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215003749",
@@ -4779,12 +4800,12 @@
   "brand": {
     "name": "ENALAPRIL"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215003749.jpg?v=1796531081",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215003749.jpg?v=1796963024",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.234Z"
+  "scrapedAt": "2026-12-11T06:00:52.552Z"
 },
 {
   "url": "https://farmacorp.com/products/8904073006575",
@@ -4805,7 +4826,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.234Z"
+  "scrapedAt": "2026-12-11T06:00:52.552Z"
 },
 {
   "url": "https://farmacorp.com/products/7770108086222",
@@ -4826,7 +4847,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.234Z"
+  "scrapedAt": "2026-12-11T06:00:52.552Z"
 },
 {
   "url": "https://farmacorp.com/products/745191",
@@ -4847,7 +4868,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.234Z"
+  "scrapedAt": "2026-12-11T06:00:52.552Z"
 },
 {
   "url": "https://farmacorp.com/products/250943",
@@ -4868,7 +4889,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.235Z"
+  "scrapedAt": "2026-12-11T06:00:52.552Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215007853",
@@ -4889,7 +4910,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.235Z"
+  "scrapedAt": "2026-12-11T06:00:52.553Z"
 },
 {
   "url": "https://farmacorp.com/products/330393",
@@ -4910,7 +4931,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.235Z"
+  "scrapedAt": "2026-12-11T06:00:52.553Z"
 },
 {
   "url": "https://farmacorp.com/products/7798051853500",
@@ -4931,7 +4952,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.235Z"
+  "scrapedAt": "2026-12-11T06:00:52.553Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215004722",
@@ -4947,12 +4968,12 @@
   "brand": {
     "name": "DICLOXACILINA"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215004722.jpg?v=1796531081",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215004722.jpg?v=1796963025",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.235Z"
+  "scrapedAt": "2026-12-11T06:00:52.553Z"
 },
 {
   "url": "https://farmacorp.com/products/216176",
@@ -4968,12 +4989,12 @@
   "brand": {
     "name": "CORODIN"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/216176.jpg?v=1796531767",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/216176.jpg?v=1796963703",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.235Z"
+  "scrapedAt": "2026-12-11T06:00:52.553Z"
 },
 {
   "url": "https://farmacorp.com/products/7770101007903",
@@ -4994,7 +5015,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.236Z"
+  "scrapedAt": "2026-12-11T06:00:52.553Z"
 },
 {
   "url": "https://farmacorp.com/products/bag-25-0020",
@@ -5015,7 +5036,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.236Z"
+  "scrapedAt": "2026-12-11T06:00:52.553Z"
 },
 {
   "url": "https://farmacorp.com/products/7770108083962",
@@ -5036,7 +5057,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.236Z"
+  "scrapedAt": "2026-12-11T06:00:52.553Z"
 },
 {
   "url": "https://farmacorp.com/products/7771011351551",
@@ -5057,7 +5078,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.236Z"
+  "scrapedAt": "2026-12-11T06:00:52.553Z"
 },
 {
   "url": "https://farmacorp.com/products/laf-18-0011",
@@ -5078,7 +5099,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.236Z"
+  "scrapedAt": "2026-12-11T06:00:52.553Z"
 },
 {
   "url": "https://farmacorp.com/products/751045",
@@ -5099,7 +5120,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.236Z"
+  "scrapedAt": "2026-12-11T06:00:52.553Z"
 },
 {
   "url": "https://farmacorp.com/products/7703763200641",
@@ -5120,7 +5141,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.236Z"
+  "scrapedAt": "2026-12-11T06:00:52.553Z"
 },
 {
   "url": "https://farmacorp.com/products/7770108610564",
@@ -5141,7 +5162,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.236Z"
+  "scrapedAt": "2026-12-11T06:00:52.553Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215007259",
@@ -5162,7 +5183,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.236Z"
+  "scrapedAt": "2026-12-11T06:00:52.553Z"
 },
 {
   "url": "https://farmacorp.com/products/199656",
@@ -5183,7 +5204,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.236Z"
+  "scrapedAt": "2026-12-11T06:00:52.553Z"
 },
 {
   "url": "https://farmacorp.com/products/217004",
@@ -5199,12 +5220,12 @@
   "brand": {
     "name": "CHELTIN"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/217004.jpg?v=1796616363",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/217004.jpg?v=1796961890",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.237Z"
+  "scrapedAt": "2026-12-11T06:00:52.553Z"
 },
 {
   "url": "https://farmacorp.com/products/250113",
@@ -5225,553 +5246,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.237Z"
-},
-{
-  "url": "https://farmacorp.com/products/751043",
-  "name": "Amoxicilina 500Mg Generico X Tableta",
-  "description": "Amoxicilina 500mg. Antibacterianos sistemicos.",
-  "offers": {
-    "price": 1.3,
-    "priceText": "1.30",
-    "priceCurrency": null,
-    "availability": null
-  },
-  "gtin": null,
-  "brand": {
-    "name": "AMOXICILINA"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/751043.jpg?v=1774900642",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:12.237Z"
-},
-{
-  "url": "https://farmacorp.com/products/250846",
-  "name": "Nucleo Cmp Forte Citidina Y Uridina X Capsula",
-  "description": "Citidin 5 monofosfato 5mg-uridin 5 trifosfato 3mg- . Psicoestimulantes  agentes usados para la adhd y nootropicos.",
-  "offers": {
-    "price": 9.69,
-    "priceText": "9.69",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "250846",
-  "brand": {
-    "name": "NUCLEO CMP"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/250846.jpg?v=1714433963",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:14.553Z"
-},
-{
-  "url": "https://farmacorp.com/products/751064",
-  "name": "Diclofenaco 75Mg Generico X Tableta",
-  "description": "Diclofenaco sodico 75mg. Antiinflamatorios  antirreumaticos.",
-  "offers": {
-    "price": 0.27,
-    "priceText": "0.27",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "751064",
-  "brand": {
-    "name": "DICLOFENACO"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/751064.jpg?v=1774900641",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:14.626Z"
-},
-{
-  "url": "https://farmacorp.com/products/121622",
-  "name": "Quetorol 20Mg Ketorolaco X Tableta",
-  "description": "Ketorolaco trometamina 20mg. Agentes antirreumáticos específicos.",
-  "offers": {
-    "price": 3.85,
-    "priceText": "3.85",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "121622",
-  "brand": {
-    "name": "QUETOROL"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/121622.jpg?v=1714433617",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:14.827Z"
-},
-{
-  "url": "https://farmacorp.com/products/rowa-00007",
-  "name": "Rowatinex X Capsula Blanda",
-  "description": "Pineno 17mg-aceite de oliva 33mg-canfeno 15mg",
-  "offers": {
-    "price": 3.79,
-    "priceText": "3.79",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "ROWA-00007",
-  "brand": {
-    "name": "ROWATINEX"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/ROWA-00007.jpg?v=1715986214",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:14.904Z"
-},
-{
-  "url": "https://farmacorp.com/products/125075",
-  "name": "Glucophage Xr 750Mg Metformina X Tableta",
-  "description": "Metformina clorhidrato 750mg. Antidiabeticos orales.",
-  "offers": {
-    "price": 3.37,
-    "priceText": "3.37",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "125075",
-  "brand": {
-    "name": "GLUCOPHAGE"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/125075.jpg?v=1714433645",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:15.450Z"
-},
-{
-  "url": "https://farmacorp.com/products/207030",
-  "name": "Propanolol 40Mg X Tableta",
-  "description": "Propanolol 40mg. Agentes beta-bloqueantes.",
-  "offers": {
-    "price": 1.51,
-    "priceText": "1.51",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "207030",
-  "brand": {
-    "name": "PROPANOLOL"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/207030.jpg?v=1714433845",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:15.477Z"
-},
-{
-  "url": "https://farmacorp.com/products/bayer-00004",
-  "name": "Cafiaspirina Comprimidos Acido Acetil Salicílico 500Mg Y Cafeína 30Mg X Tableta",
-  "description": "Dolor de cabeza reanima.Acido acetil salicílico 500mg  cafeína 30mg. Analgésico  antimigrañoso.",
-  "offers": {
-    "price": 0.73,
-    "priceText": "0.73",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "BAYER-00004",
-  "brand": {
-    "name": "CAFIASPIRINA"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/BAYER-00004.jpg?v=1715986287",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:15.593Z"
-},
-{
-  "url": "https://farmacorp.com/products/7800004506194",
-  "name": "Armonyl Noche X Cápsula",
-  "description": "Valeriana 200mg-passiflora 50mg-manzanilla 50mg",
-  "offers": {
-    "price": 5.71,
-    "priceText": "5.71",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "7800004506194",
-  "brand": {
-    "name": "ARMONYL"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7800004506194.jpg?v=1714442330",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:15.757Z"
-},
-{
-  "url": "https://farmacorp.com/products/125067",
-  "name": "Glucophage Xr 500Mg Metformina X Tableta",
-  "description": "Metformina clorhidrato 500mg. Antidiabeticos orales.",
-  "offers": {
-    "price": 2.72,
-    "priceText": "2.72",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "125067",
-  "brand": {
-    "name": "GLUCOPHAGE"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/125067.jpg?v=1714433638",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:15.854Z"
-},
-{
-  "url": "https://farmacorp.com/products/07793640217985",
-  "name": "Aspirinetas Ácido Acetilsalicílico 100Mg X Tableta",
-  "description": "Indicaciones terapeuticas: Prevención cardiovascular. Analgésicos no narcóticos  antipiréticos.Principio activo: Acido acetil salicilico 100mg.",
-  "offers": {
-    "price": 0.83,
-    "priceText": "0.83",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "07793640217985",
-  "brand": {
-    "name": "ASPIRINETAS"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/07793640217985.jpg?v=1714442120",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:15.855Z"
-},
-{
-  "url": "https://farmacorp.com/products/7775110090861",
-  "name": "Bacterzim Sulfametoxazoltrimetoprima X Comprimido",
-  "description": "Bacterzim. Sulfametroxazol 800 mg y Trimetoprima 160 mg. Antibacteriano.",
-  "offers": {
-    "price": 1.38,
-    "priceText": "1.38",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "7775110090861",
-  "brand": {
-    "name": "BACTERZIM"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7775110090861.jpg?v=1796616434",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:15.952Z"
-},
-{
-  "url": "https://farmacorp.com/products/210085",
-  "name": "Bacterol Forte Sulfametoxazol 800Mg Y Trimetoprima 160Mg X Tableta",
-  "description": "Sulfametoxazol 800mg-trimetoprima 160mg- . Antibacterianos sistemicos.",
-  "offers": {
-    "price": 5.98,
-    "priceText": "5.98",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "210085",
-  "brand": {
-    "name": "BACTEROL"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/210085.jpg?v=1714433880",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:16.250Z"
-},
-{
-  "url": "https://farmacorp.com/products/121823",
-  "name": "Eutirox 25Mcg Levotiroxina X Tableta",
-  "description": "Levotiroxina sodica 25mcg. Terapia de hormona tiroidea.",
-  "offers": {
-    "price": 1.69,
-    "priceText": "1.69",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "121823",
-  "brand": {
-    "name": "EUTIROX"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/121823.jpg?v=1714433620",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:16.397Z"
-},
-{
-  "url": "https://farmacorp.com/products/bayer-02285",
-  "name": "Cardioaspirina 100Mg X Tableta",
-  "description": "Prevención cardiovascular.Acido acetil salicilico 100mg. Inhibidores agregacion plaquetaria.",
-  "offers": {
-    "price": 2.93,
-    "priceText": "2.93",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "BAYER-02285",
-  "brand": {
-    "name": "CARDIOASPIRINA"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/BAYER-02285.jpg?v=1715986289",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:16.584Z"
-},
-{
-  "url": "https://farmacorp.com/products/745094",
-  "name": "Aciclovir 800Mg Generico X Tableta",
-  "description": "Aciclovir 800mg. Antivirales sistemicos.",
-  "offers": {
-    "price": 4.77,
-    "priceText": "4.77",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "745094",
-  "brand": {
-    "name": "ACICLOVIR"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/745094.jpg?v=1774900654",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:17.121Z"
-},
-{
-  "url": "https://farmacorp.com/products/250219",
-  "name": "Clofenac 75Mg Diclofenaco Sodico X Tableta",
-  "description": "Diclofenaco sodico 75mg. Descongestivos nasales para uso sistémico.",
-  "offers": {
-    "price": 4.08,
-    "priceText": "4.08",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "250219",
-  "brand": {
-    "name": "CLOFENAC"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/250219.jpg?v=1714433950",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:17.177Z"
-},
-{
-  "url": "https://farmacorp.com/products/7750215030356",
-  "name": "Diclofenaco Sódico 100Mg Amaria X Tableta",
-  "description": "Diclofenaco Sódico 100Mg Amaria X Tableta ",
-  "offers": {
-    "price": 1.36,
-    "priceText": "1.36",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "7750215030356",
-  "brand": {
-    "name": "AMARIA"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215030356.jpg?v=1785474248",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:17.295Z"
-},
-{
-  "url": "https://farmacorp.com/products/7703763687688",
-  "name": "Losartan Losar-Letic 50Mg Farmacorp X Tableta",
-  "description": "Losartan Losar-Letic 50Mg Farmacorp X Tableta",
-  "offers": {
-    "price": 1.16,
-    "priceText": "1.16",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "7703763687688",
-  "brand": {
-    "name": "LOSAR-LETIC"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763687688.jpg?v=1780461502",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:17.591Z"
-},
-{
-  "url": "https://farmacorp.com/products/120500",
-  "name": "Glucophage 500Mg Metformina X Tableta",
-  "description": "Metformina clorhidrato 500mg. Antidiabeticos orales.",
-  "offers": {
-    "price": 1.9,
-    "priceText": "1.90",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "120500",
-  "brand": {
-    "name": "GLUCOPHAGE"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/120500.jpg?v=1717011674",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:17.662Z"
-},
-{
-  "url": "https://farmacorp.com/products/7770102000781",
-  "name": "Glemaz Met 2Mg Glimepirida Y 1000Mg Metformina Clorhidrato X Tableta",
-  "description": "Glimepirida 2mg-metformina clorhidrato 1000mg- . Antidiabeticos orales.",
-  "offers": {
-    "price": 7.24,
-    "priceText": "7.24",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "7770102000781",
-  "brand": {
-    "name": "GLEMAZ"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770102000781.jpg?v=1714440306",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:17.867Z"
-},
-{
-  "url": "https://farmacorp.com/products/250110",
-  "name": "Blocar 6.25Mg Carvedilol X Tableta",
-  "description": "Carvedilol 6.25mg. Agentes beta-bloqueantes.",
-  "offers": {
-    "price": 3.63,
-    "priceText": "3.63",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "250110",
-  "brand": {
-    "name": "BLOCAR"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/250110.jpg?v=1714433947",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:18.506Z"
-},
-{
-  "url": "https://farmacorp.com/products/191146",
-  "name": "Prednisona Lch 5Mg X Tableta",
-  "description": "Prednisona 5mg. Descongestivos nasales para uso sistémico.",
-  "offers": {
-    "price": 1.73,
-    "priceText": "1.73",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "191146",
-  "brand": {
-    "name": "PREDNISONA"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/191146.jpg?v=1714433784",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:18.674Z"
-},
-{
-  "url": "https://farmacorp.com/products/7703763279241",
-  "name": "Dolo Febrex Ibuprofeno 600Mg Amaria X Tableta",
-  "description": "Dolo Febrex Ibuprofeno 600Mg Amaria X Tableta",
-  "offers": {
-    "price": 1.68,
-    "priceText": "1.68",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "7703763279241",
-  "brand": {
-    "name": "AMARIA"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763279241_debd7906-6010-433d-b996-f412bc28b3c3.jpg?v=1796531685",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:18.953Z"
-},
-{
-  "url": "https://farmacorp.com/products/745071",
-  "name": "Punacap X Tableta",
-  "description": "Paracetamol 450mg-acetazolamida 250mg-cafeina 30mg. Analgesicos no narcoticos  antipireticos.",
-  "offers": {
-    "price": 5.41,
-    "priceText": "5.41",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "745071",
-  "brand": {
-    "name": "PUNACAP"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/745071.jpg?v=1714434627",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:20.238Z"
-},
-{
-  "url": "https://farmacorp.com/products/7770101009891",
-  "name": "Glucophage Xr 1000Mg Metformina X Tableta Liberacion Prolongada",
-  "description": "Glucophage xr 1000mg metformina x tableta liberacion prolongada.",
-  "offers": {
-    "price": 3.99,
-    "priceText": "3.99",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "7770101009891",
-  "brand": {
-    "name": "GLUCOPHAGE"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770101009891.jpg?v=1714440299",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:21.437Z"
+  "scrapedAt": "2026-12-11T06:00:52.554Z"
 },
 {
   "url": "https://farmacorp.com/products/7800028005574",
@@ -5792,7 +5267,49 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:21.791Z"
+  "scrapedAt": "2026-12-11T06:01:00.354Z"
+},
+{
+  "url": "https://farmacorp.com/products/7750215030356",
+  "name": "Diclofenaco Sódico 100Mg Amaria X Tableta",
+  "description": "Diclofenaco Sódico 100Mg Amaria X Tableta ",
+  "offers": {
+    "price": 1.36,
+    "priceText": "1.36",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "7750215030356",
+  "brand": {
+    "name": "AMARIA"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215030356.jpg?v=1785474248",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:02.856Z"
+},
+{
+  "url": "https://farmacorp.com/products/7703763279241",
+  "name": "Dolo Febrex Ibuprofeno 600Mg Amaria X Tableta",
+  "description": "Dolo Febrex Ibuprofeno 600Mg Amaria X Tableta",
+  "offers": {
+    "price": 1.68,
+    "priceText": "1.68",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "7703763279241",
+  "brand": {
+    "name": "AMARIA"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763279241_7486aa70-a680-4ba3-9031-859000130392.jpg?v=1796963624",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:02.956Z"
 },
 {
   "url": "https://farmacorp.com/products/745281",
@@ -5813,28 +5330,7 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:21.938Z"
-},
-{
-  "url": "https://farmacorp.com/products/120916",
-  "name": "Eutirox 50Mcg Levotiroxina X Tableta",
-  "description": "Levotiroxina sodica 50mcg. Antineoplasico  hormona y varios.",
-  "offers": {
-    "price": 1.66,
-    "priceText": "1.66",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "120916",
-  "brand": {
-    "name": "EUTIROX"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/120916.jpg?v=1717011680",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:21.979Z"
+  "scrapedAt": "2026-12-11T06:01:03.083Z"
 },
 {
   "url": "https://farmacorp.com/products/7750215030318",
@@ -5850,117 +5346,12 @@
   "brand": {
     "name": "AMARIA"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215030318.jpg?v=1796531686",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215030318.jpg?v=1796963626",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:22.733Z"
-},
-{
-  "url": "https://farmacorp.com/products/171711",
-  "name": "Dolanet 500Mg Dipirona X Tableta",
-  "description": "Dipirona 500mg. Analgesicos no narcoticos  antipireticos.",
-  "offers": {
-    "price": 1.1,
-    "priceText": "1.10",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "171711",
-  "brand": {
-    "name": "DOLANET"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/171711.jpg?v=1714433726",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:22.835Z"
-},
-{
-  "url": "https://farmacorp.com/products/121820",
-  "name": "Eutirox 100Mcg Levotiroxina X Tableta",
-  "description": "Levotiroxina sodica 0.1mg. Antineoplasico  hormona y varios.",
-  "offers": {
-    "price": 1.75,
-    "priceText": "1.75",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "121820",
-  "brand": {
-    "name": "EUTIROX"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/121820.jpg?v=1714433619",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:23.263Z"
-},
-{
-  "url": "https://farmacorp.com/products/7775110091110",
-  "name": "Gliness 10Mg Dapagliflozina X Comprimido",
-  "description": "Gliness 10Mg Dapagliflozina X Comprimido. Hipoglucemiante",
-  "offers": {
-    "price": 5.24,
-    "priceText": "5.24",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "7775110091110",
-  "brand": {
-    "name": "GLINESS"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7775110091110.jpg?v=1796531090",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:23.312Z"
-},
-{
-  "url": "https://farmacorp.com/products/10181",
-  "name": "Antifludes X Cápsula",
-  "description": "Antifludes X Cápsula",
-  "offers": {
-    "price": 4.29,
-    "priceText": "4.29",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "10181",
-  "brand": {
-    "name": "ANTIFLUDES"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/10181.jpg?v=1714433288",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:23.403Z"
-},
-{
-  "url": "https://farmacorp.com/products/745254",
-  "name": "Ibuprofeno 400Mg Generico X Tableta",
-  "description": "Ibuprofeno 400mg. Antiinflamatorios  antirreumaticos.",
-  "offers": {
-    "price": 0.61,
-    "priceText": "0.61",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "745254",
-  "brand": {
-    "name": "IBUPROFENO"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/745254.jpg?v=1774900650",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:23.465Z"
+  "scrapedAt": "2026-12-11T06:01:03.696Z"
 },
 {
   "url": "https://farmacorp.com/products/7798032936086",
@@ -5976,12 +5367,96 @@
   "brand": {
     "name": "FABOGESIC"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7798032936086_e8640b48-8f7f-4810-a8f8-21e93df12bd4.jpg?v=1796532196",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7798032936086_1231fbf2-e019-47d9-bc2c-b15700ecdc06.jpg?v=1796964119",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:23.561Z"
+  "scrapedAt": "2026-12-11T06:01:04.207Z"
+},
+{
+  "url": "https://farmacorp.com/products/7703763687688",
+  "name": "Losartan Losar-Letic 50Mg Farmacorp X Tableta",
+  "description": "Losartan Losar-Letic 50Mg Farmacorp X Tableta",
+  "offers": {
+    "price": 1.16,
+    "priceText": "1.16",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "7703763687688",
+  "brand": {
+    "name": "LOSAR-LETIC"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763687688.jpg?v=1780461502",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:04.308Z"
+},
+{
+  "url": "https://farmacorp.com/products/745202",
+  "name": "Diclofenaco 100Mg Generico X Tableta",
+  "description": "Diclofenaco sodico 100mg. Antiinflamatorios  antirreumaticos.",
+  "offers": {
+    "price": 0.38,
+    "priceText": "0.38",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "745202",
+  "brand": {
+    "name": "DICLOFENACO"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/745202.jpg?v=1774900650",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:04.675Z"
+},
+{
+  "url": "https://farmacorp.com/products/751261",
+  "name": "Paracetamol 500Mg Generico X Tableta",
+  "description": "Paracetamol 500mg. Analgesicos no narcoticos  antipireticos.",
+  "offers": {
+    "price": 0.67,
+    "priceText": "0.67",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "751261",
+  "brand": {
+    "name": "PARACETAMOL"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/751261.jpg?v=1774900629",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:04.702Z"
+},
+{
+  "url": "https://farmacorp.com/products/7703763501984",
+  "name": "Divafen 50Mg Diclofenaco Sódico Farmacorp X Tableta",
+  "description": "Divafen 50Mg Diclofenaco Sódico Farmacorp X Tableta",
+  "offers": {
+    "price": 0.97,
+    "priceText": "0.97",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "7703763501984",
+  "brand": {
+    "name": "DIVAFEN"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763501984.jpg?v=1796963995",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:04.852Z"
 },
 {
   "url": "https://farmacorp.com/products/7793640215523",
@@ -6002,217 +5477,196 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:24.233Z"
+  "scrapedAt": "2026-12-11T06:01:04.887Z"
 },
 {
-  "url": "https://farmacorp.com/products/7750215030240",
-  "name": "Atorvastatina 10Mg X Tableta Recubierta",
-  "description": "Atorvastatina 10Mg X Tableta Recubierta",
+  "url": "https://farmacorp.com/products/07793640217985",
+  "name": "Aspirinetas Ácido Acetilsalicílico 100Mg X Tableta",
+  "description": "Indicaciones terapeuticas: Prevención cardiovascular. Analgésicos no narcóticos  antipiréticos.Principio activo: Acido acetil salicilico 100mg.",
   "offers": {
-    "price": 1.97,
-    "priceText": "1.97",
+    "price": 0.83,
+    "priceText": "0.83",
     "priceCurrency": "BOB",
     "availability": "InStock"
   },
-  "gtin": "7750215030240",
+  "gtin": "07793640217985",
   "brand": {
-    "name": "ATORVASTATINA"
+    "name": "ASPIRINETAS"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215030240.jpg?v=1769026230",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/07793640217985.jpg?v=1714442120",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:24.418Z"
+  "scrapedAt": "2026-12-11T06:01:05.216Z"
 },
 {
-  "url": "https://farmacorp.com/products/129779",
-  "name": "Diposan 100Mg Dimetilpolisiloxano X Tableta",
-  "description": "Dimetilpolisiloxano 100mg. Antiacidos  antiflatulentos  antiulcerosos.",
+  "url": "https://farmacorp.com/products/7703763802630",
+  "name": "Melox-Letic 15Mg Meloxicam Farmacorp X Tableta",
+  "description": "Melox-Letic 15Mg Meloxicam Farmacorp X Tableta",
   "offers": {
-    "price": 2.93,
-    "priceText": "2.93",
+    "price": 2.88,
+    "priceText": "2.88",
     "priceCurrency": "BOB",
     "availability": "InStock"
   },
-  "gtin": "129779",
+  "gtin": "7703763802630",
   "brand": {
-    "name": "DIPOSAN"
+    "name": "MELOX-LETIC"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/129779.jpg?v=1714433657",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763802630.jpg?v=1796963996",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:24.476Z"
+  "scrapedAt": "2026-12-11T06:01:05.493Z"
 },
 {
-  "url": "https://farmacorp.com/products/7800007806222",
-  "name": "Paracetamol Lch 500Mg X Tableta",
-  "description": "Paracetamol 500mg. Analgesicos no narcoticos  antipireticos.",
+  "url": "https://farmacorp.com/products/250337",
+  "name": "Dioxadol 500Mg Dipirona Magnesica X Tableta",
+  "description": "Dipirona magnesica 500mg. Analgesicos no narcoticos  antipireticos.",
   "offers": {
-    "price": 0.92,
-    "priceText": "0.92",
+    "price": 3.57,
+    "priceText": "3.57",
     "priceCurrency": "BOB",
     "availability": "InStock"
   },
-  "gtin": "7800007806222",
+  "gtin": "250337",
   "brand": {
-    "name": "PARACETAMOL"
+    "name": "DIOXADOL"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7800007806222.jpg?v=1714442360",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/250337.jpg?v=1714433952",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:24.746Z"
+  "scrapedAt": "2026-12-11T06:01:05.789Z"
 },
 {
-  "url": "https://farmacorp.com/products/745210",
-  "name": "Dipirona Metamizol 1G Generico Y 2Ml X Ampolla",
-  "description": "Dipirona Metamizol 1g Generico Y 2ml X Ampolla",
+  "url": "https://farmacorp.com/products/7798032935126",
+  "name": "Fabogesic 600Mg Ibuprofeno X Cápsula Blanda",
+  "description": "Fabogesic 600Mg Ibuprofeno X Cápsula Blanda",
   "offers": {
-    "price": 1.9,
-    "priceText": "1.90",
+    "price": 4,
+    "priceText": "4.00",
     "priceCurrency": "BOB",
     "availability": "InStock"
   },
-  "gtin": "745210",
+  "gtin": "7798032935126",
   "brand": {
-    "name": "DIPIRONA"
+    "name": "FABOGESIC"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/745210.jpg?v=1774973821",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7798032935126_0fff5905-03f4-45c1-b59e-a69c5dfdc998.jpg?v=1779424792",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:25.045Z"
+  "scrapedAt": "2026-12-11T06:01:05.898Z"
 },
 {
-  "url": "https://farmacorp.com/products/751327",
-  "name": "Metformina 850Mg Generico X Tableta",
+  "url": "https://farmacorp.com/products/7750215004487",
+  "name": "Omeprazol 20Mg  Antiulceroso Farmacorp X Cápsula De Liberación Prolongada",
+  "description": "Descripción:\nMedicamento inhibidor de la bomba de protones (IBP) utilizado para reducir la producción de ácido en el estómago. Cada cápsula contiene 20 mg de omeprazol en una formulación de liberación retardada lo que asegura que el principio activo llegue al intestino delgado antes de ser liberado para una acción más efectiva. Es ampliamente recetado para el tratamiento de la acidez estomacal frecuente la enfermedad por reflujo gastroesofágico (ERGE) úlceras gástricas y duodenales y otras condiciones relacionadas con el exceso de ácido.\nBeneficios y características:\n\n\nContiene Omeprazol 20 mg  eficaz para reducir la acidez estomacal.\n\nFormulación de liberación retardada para una acción sostenida y protección del principio activo.\n\nAlivia la acidez estomacal el reflujo y los síntomas de dispepsia.\n\nAyuda en la curación de úlceras gástricas y duodenales .\n\n",
+  "offers": {
+    "price": 0.87,
+    "priceText": "0.87",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "7750215004487",
+  "brand": {
+    "name": "OMEPRAZOL"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215004487.jpg?v=1796961849",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:05.940Z"
+},
+{
+  "url": "https://farmacorp.com/products/7750215030325",
+  "name": "Enalapril Maleato 10Mg Amaria X Tableta",
+  "description": "Enalapril Maleato 10Mg Amaria X Tableta",
+  "offers": {
+    "price": 0.51,
+    "priceText": "0.51",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "7750215030325",
+  "brand": {
+    "name": "AMARIA"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215030325.jpg?v=1779251885",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:06.099Z"
+},
+{
+  "url": "https://farmacorp.com/products/745288",
+  "name": "Metformina 850Mg Genérico X Tableta",
   "description": "Metformina clorhidrato 850mg. Antidiabeticos orales.",
   "offers": {
-    "price": 1.6,
-    "priceText": "1.60",
+    "price": 0.67,
+    "priceText": "0.67",
     "priceCurrency": "BOB",
     "availability": "InStock"
   },
-  "gtin": "751327",
+  "gtin": "745288",
   "brand": {
     "name": "METFORMINA"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/751327.jpg?v=1774900628",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/745288.jpg?v=1796963069",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:25.439Z"
+  "scrapedAt": "2026-12-11T06:01:06.257Z"
 },
 {
-  "url": "https://farmacorp.com/products/751261",
-  "name": "Paracetamol 500Mg Generico X Tableta",
-  "description": "Paracetamol 500mg. Analgesicos no narcoticos  antipireticos.",
+  "url": "https://farmacorp.com/products/250937",
+  "name": "Refrianex Comprimidos X Tableta",
+  "description": "Resfriado y gripe.D isoefedrina sulfato 60mg  clorfeniramina maleato 4mg  paracetamol 500mg.",
   "offers": {
-    "price": 0.46,
-    "priceText": "0.46",
+    "price": 3.37,
+    "priceText": "3.37",
     "priceCurrency": "BOB",
     "availability": "InStock"
   },
-  "gtin": "751261",
+  "gtin": "250937",
   "brand": {
-    "name": "PARACETAMOL"
+    "name": "REFRIANEX"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/751261.jpg?v=1774900629",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/250937.jpg?v=1714433970",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:25.808Z"
+  "scrapedAt": "2026-12-11T06:01:07.256Z"
 },
 {
-  "url": "https://farmacorp.com/products/1060766",
-  "name": "Guantes De Nitrilo Farmacorp Talla Xs Azul X Unidad",
-  "description": "Indumentaria descartable",
+  "url": "https://farmacorp.com/products/7793640215479",
+  "name": "Actron Ibuprofeno 400Mg X Capsula Blanda",
+  "description": "Descripción:\nAnalgésico y antiinflamatorio de rápida acción diseñado para el alivio efectivo de dolores moderados a intensos y la reducción de la fiebre. Cada cápsula blanda contiene 400mg de Ibuprofeno un antiinflamatorio no esteroideo (AINE) reconocido por su capacidad para actuar rápidamente sobre el dolor la inflamación y la temperatura corporal elevada.\nCaracterísticas:\nFormato: Cápsulas blandas.\nPresentación: 1 cápsula.\nPrincipio Activo: Ibuprofeno 400mg.\nAcción: Analgésico (alivia el dolor) Antiinflamatorio (reduce la inflamación) y Antipirético (baja la fiebre).",
   "offers": {
-    "price": 0.43,
-    "priceText": "0.43",
+    "price": 2.14,
+    "priceText": "2.14",
     "priceCurrency": "BOB",
     "availability": "InStock"
   },
-  "gtin": "1060766",
+  "gtin": "7793640215479",
   "brand": {
-    "name": "FARMACORP"
+    "name": "ACTRON"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/1060766.jpg?v=1796531744",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7793640215479.jpg?v=1714442120",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:25.917Z"
-},
-{
-  "url": "https://farmacorp.com/products/250111",
-  "name": "Blocar 12.5Mg Carvedilol X Tableta",
-  "description": "Carvedilol 12.5mg. Agentes beta-bloqueantes.",
-  "offers": {
-    "price": 5.46,
-    "priceText": "5.46",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "250111",
-  "brand": {
-    "name": "BLOCAR"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/250111.jpg?v=1714433948",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:26.060Z"
-},
-{
-  "url": "https://farmacorp.com/products/7798032932514",
-  "name": "Izotrop Azitromicina 500Mg X Comprimido",
-  "description": "Izotrop Azitromicina 500Mg X Comprimido",
-  "offers": {
-    "price": 10,
-    "priceText": "10.00",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "7798032932514",
-  "brand": {
-    "name": "IZOTROP"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7798032932514.jpg?v=1780461505",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:26.331Z"
-},
-{
-  "url": "https://farmacorp.com/products/7703763501984",
-  "name": "Divafen 50Mg Diclofenaco Sódico Farmacorp X Tableta",
-  "description": "Divafen 50Mg Diclofenaco Sódico Farmacorp X Tableta",
-  "offers": {
-    "price": 0.97,
-    "priceText": "0.97",
-    "priceCurrency": "BOB",
-    "availability": "InStock"
-  },
-  "gtin": "7703763501984",
-  "brand": {
-    "name": "DIVAFEN"
-  },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763501984.jpg?v=1796532074",
-  "reviewCount": null,
-  "rating": null,
-  "inputUrl": "https://farmacorp.com/collections/medicamentos",
-  "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:26.466Z"
+  "scrapedAt": "2026-12-11T06:01:07.663Z"
 },
 {
   "url": "https://farmacorp.com/products/7770108121671",
@@ -6228,33 +5682,201 @@
   "brand": {
     "name": "TYPIREC"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770108121671.jpg?v=1796532128",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770108121671.jpg?v=1796964051",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:26.572Z"
+  "scrapedAt": "2026-12-11T06:01:07.854Z"
 },
 {
-  "url": "https://farmacorp.com/products/7792183487961",
-  "name": "Atenolol 50 Mg X Comprimido",
-  "description": "Presentación: Caja\nPrincipio Activo: Atenolol 50Mg\nForma Farmaceutica:Comprimido\nVía De Administración: Oral Solido.",
+  "url": "https://farmacorp.com/products/120917",
+  "name": "Eutirox 75Mcg Levotiroxina X Tableta",
+  "description": "Levotiroxina sodica 75mcg. Antineoplasico  hormona y varios.",
   "offers": {
-    "price": 2.58,
-    "priceText": "2.58",
+    "price": 1.68,
+    "priceText": "1.68",
     "priceCurrency": "BOB",
     "availability": "InStock"
   },
-  "gtin": "7792183487961",
+  "gtin": "120917",
   "brand": {
-    "name": "ATENOLOL"
+    "name": "EUTIROX"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7792183487961.jpg?v=1769023813",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/120917.jpg?v=1717011680",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:27.267Z"
+  "scrapedAt": "2026-12-11T06:01:07.969Z"
+},
+{
+  "url": "https://farmacorp.com/products/7770101005930",
+  "name": "Quetorol 30Mg Ketorolaco Sublingual X Tableta",
+  "description": "Ketorolaco trometamina 30mg. Analgesicos no narcoticos  antipireticos.",
+  "offers": {
+    "price": 4.95,
+    "priceText": "4.95",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "7770101005930",
+  "brand": {
+    "name": "QUETOROL"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770101005930.jpg?v=1714440256",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:08.051Z"
+},
+{
+  "url": "https://farmacorp.com/products/745320",
+  "name": "Paracetamol 500Mg Generico X Tableta",
+  "description": "Paracetamol 500mg. Analgesicos no narcoticos  antipireticos.",
+  "offers": {
+    "price": 0.2,
+    "priceText": "0.20",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "745320",
+  "brand": {
+    "name": "PARACETAMOL"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/745320.jpg?v=1774900654",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:08.154Z"
+},
+{
+  "url": "https://farmacorp.com/products/7750215030301",
+  "name": "Paracetamol 1G Amaria X Tableta",
+  "description": "Paracetamol 1G Amaria X Tableta",
+  "offers": {
+    "price": 1.42,
+    "priceText": "1.42",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "7750215030301",
+  "brand": {
+    "name": "AMARIA"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7750215030301_14476202-8092-481d-b5b8-0b5a5ac57b60.jpg?v=1779251883",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:08.558Z"
+},
+{
+  "url": "https://farmacorp.com/products/745314",
+  "name": "Omeprazol 20Mg Generico X Capsula",
+  "description": "Omeprazol 20mg. Antiácidos  anti flatulentos  antiulcerosos.",
+  "offers": {
+    "price": 0.95,
+    "priceText": "0.95",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "745314",
+  "brand": {
+    "name": "OMEPRAZOL"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/745314.jpg?v=1774900651",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:08.793Z"
+},
+{
+  "url": "https://farmacorp.com/products/7770101007125",
+  "name": "Flogiatrin B12 Nf X Tableta",
+  "description": "Piridoxina clorhidrato 150mg-piroxicam 10mg-cianocobalamina 2.5mg. Antiinflamatorios  antirreumaticos.",
+  "offers": {
+    "price": 8.28,
+    "priceText": "8.28",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "7770101007125",
+  "brand": {
+    "name": "FLOGIATRIN"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770101007125.jpg?v=1714440269",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:08.952Z"
+},
+{
+  "url": "https://farmacorp.com/products/120916",
+  "name": "Eutirox 50Mcg Levotiroxina X Tableta",
+  "description": "Levotiroxina sodica 50mcg. Antineoplasico  hormona y varios.",
+  "offers": {
+    "price": 1.66,
+    "priceText": "1.66",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "120916",
+  "brand": {
+    "name": "EUTIROX"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/120916.jpg?v=1717011680",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:09.041Z"
+},
+{
+  "url": "https://farmacorp.com/products/745255",
+  "name": "Ibuprofeno 600Mg Generico X Tableta",
+  "description": "Ibuprofeno 600mg. Antiinflamatorios  antirreumaticos.",
+  "offers": {
+    "price": 0.81,
+    "priceText": "0.81",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "745255",
+  "brand": {
+    "name": "IBUPROFENO"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/745255.jpg?v=1774900652",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:09.352Z"
+},
+{
+  "url": "https://farmacorp.com/products/121820",
+  "name": "Eutirox 100Mcg Levotiroxina X Tableta",
+  "description": "Levotiroxina sodica 0.1mg. Antineoplasico  hormona y varios.",
+  "offers": {
+    "price": 1.75,
+    "priceText": "1.75",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "121820",
+  "brand": {
+    "name": "EUTIROX"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/121820.jpg?v=1714433619",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:09.470Z"
 },
 {
   "url": "https://farmacorp.com/products/7770101006746",
@@ -6275,26 +5897,404 @@
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:27.467Z"
+  "scrapedAt": "2026-12-11T06:01:09.576Z"
 },
 {
-  "url": "https://farmacorp.com/products/7770102003973",
-  "name": "Clofexan Diclofenaco Paracetamol X Comprimido",
-  "description": "Clofexan diclofenaco paracetamol x comprimido",
+  "url": "https://farmacorp.com/products/7800007679895",
+  "name": "Losartan Potasico 50Mg Lch X Tableta",
+  "description": "Losartan potasico 50mg. Antagonistas de angiotensina ii  monodrogas.",
   "offers": {
-    "price": 5.08,
-    "priceText": "5.08",
+    "price": 3.06,
+    "priceText": "3.06",
     "priceCurrency": "BOB",
     "availability": "InStock"
   },
-  "gtin": "7770102003973",
+  "gtin": "7800007679895",
   "brand": {
-    "name": "CLOFEXAN"
+    "name": "LOSARTAN"
   },
-  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770102003973_f9718fce-43f7-41cb-8594-d6495fa890c7.jpg?v=1714440338",
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7800007679895.jpg?v=1714442341",
   "reviewCount": null,
   "rating": null,
   "inputUrl": "https://farmacorp.com/collections/medicamentos",
   "marketplace": "farmacorp.com",
-  "scrapedAt": "2026-12-07T04:13:29.430Z"
+  "scrapedAt": "2026-12-11T06:01:09.652Z"
+},
+{
+  "url": "https://farmacorp.com/products/10181",
+  "name": "Antifludes X Cápsula",
+  "description": "Antifludes X Cápsula",
+  "offers": {
+    "price": 4.29,
+    "priceText": "4.29",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "10181",
+  "brand": {
+    "name": "ANTIFLUDES"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/10181.jpg?v=1714433288",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:09.751Z"
+},
+{
+  "url": "https://farmacorp.com/products/120246",
+  "name": "Aspirina 500Mg Adulto X Tableta",
+  "description": "Para el dolor de cabeza.Ácido acetil salicílico 500mg. Analgésicos no narcóticos  antipiréticos.",
+  "offers": {
+    "price": 0.64,
+    "priceText": "0.64",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "120246",
+  "brand": {
+    "name": "ASPIRINA"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/120246.jpg?v=1717011670",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:10.300Z"
+},
+{
+  "url": "https://farmacorp.com/products/7703763995714",
+  "name": "Omeprazol 20Mg X Cápsula",
+  "description": "Omeprazol 20Mg X Cápsula Liberación Retardada",
+  "offers": {
+    "price": 1.31,
+    "priceText": "1.31",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "7703763995714",
+  "brand": {
+    "name": "OMEPRAZOL"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763995714.jpg?v=1796963603",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:10.422Z"
+},
+{
+  "url": "https://farmacorp.com/products/8902281096029",
+  "name": "Ibuflamar P Ibuprofeno 400Mg Y Paracetamol 500Mg X Comprimido",
+  "description": "Ibuflamar P Ibuprofeno 400Mg Y Paracetamol 500Mg X Comprimido",
+  "offers": {
+    "price": 2.35,
+    "priceText": "2.35",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "8902281096029",
+  "brand": {
+    "name": "IBUFLAMAR"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/8902281096029.jpg?v=1796963461",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:10.456Z"
+},
+{
+  "url": "https://farmacorp.com/products/7840213261972",
+  "name": "Dapaglix 10Mg Dapagliflozina X Comprimido",
+  "description": "Presentación: Caja\nPrincipio Activo:Dapagliflozina 10Mg\nForma Farmaceutica:Comp. Recubierto\nVía De Administración: Oral Solido.",
+  "offers": {
+    "price": 6.73,
+    "priceText": "6.73",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "7840213261972",
+  "brand": {
+    "name": "DAPAGLIX"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7840213261972.jpg?v=1714442803",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:10.667Z"
+},
+{
+  "url": "https://farmacorp.com/products/7703763070237",
+  "name": "Amoxicilina 500Mg X Cápsula",
+  "description": "Amoxicilina 500Mg X Cápsula",
+  "offers": {
+    "price": 1.12,
+    "priceText": "1.12",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "7703763070237",
+  "brand": {
+    "name": "AMOXICILINA"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763070237.jpg?v=1778646978",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:10.718Z"
+},
+{
+  "url": "https://farmacorp.com/products/745040",
+  "name": "Paracetamol 1G X Tableta",
+  "description": "Paracetamol 1gr. Analgésicos no narcóticos  antipiréticos.",
+  "offers": {
+    "price": 0.74,
+    "priceText": "0.74",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "745040",
+  "brand": {
+    "name": "PARACETAMOL"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/745040_69576814-d73c-4b5a-89d6-811a8ece75a1.jpg?v=1796962384",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:11.231Z"
+},
+{
+  "url": "https://farmacorp.com/products/7703763189090",
+  "name": "La Sante Amoxicilina 1G X Tableta",
+  "description": "Amoxicilina 1gr x 20 tab (la sante)",
+  "offers": {
+    "price": 2.65,
+    "priceText": "2.65",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "7703763189090",
+  "brand": {
+    "name": "AMOXICILINA"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7703763189090.jpg?v=1796963599",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:11.242Z"
+},
+{
+  "url": "https://farmacorp.com/products/305357",
+  "name": "Uvamin Retard 100Mg Nitrofurantoina X Capsula",
+  "description": "Nitrofurantoina 100mg. Antisepticos  antiinfecciosos urinario.",
+  "offers": {
+    "price": 6.12,
+    "priceText": "6.12",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "305357",
+  "brand": {
+    "name": "UVAMIN RETARD"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/305357.jpg?v=1714434107",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:12.151Z"
+},
+{
+  "url": "https://farmacorp.com/products/745256",
+  "name": "Ibuprofeno 800Mg Generico X Tableta",
+  "description": "Ibuprofeno 800mg. Antiinflamatorios  antirreumaticos.",
+  "offers": {
+    "price": 1.03,
+    "priceText": "1.03",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "745256",
+  "brand": {
+    "name": "IBUPROFENO"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/745256.jpg?v=1774900653",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:12.153Z"
+},
+{
+  "url": "https://farmacorp.com/products/6221075124153",
+  "name": "Dolo Febrex 400Mg Ibuprofeno Amaria X Cápsula",
+  "description": "Dolo Febrex 400Mg Ibuprofeno Amaria X Cápsula",
+  "offers": {
+    "price": 2.12,
+    "priceText": "2.12",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "6221075124153",
+  "brand": {
+    "name": "AMARIA"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/6221075124153.jpg?v=1705676329",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:12.154Z"
+},
+{
+  "url": "https://farmacorp.com/products/7770105009149",
+  "name": "Digestan Compuesto X Sobre",
+  "description": "Bicarbonato de sodio 4.2gr-carbonato de calcio/magnesio 0.3gr-paracetamol 0.750gr. Digestivos  antiflatulentos.",
+  "offers": {
+    "price": 5.13,
+    "priceText": "5.13",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "7770105009149",
+  "brand": {
+    "name": "DIGESTAN"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770105009149_68426c53-bdb1-49ff-8883-14deb09e7699.jpg?v=1796878351",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:12.417Z"
+},
+{
+  "url": "https://farmacorp.com/products/7770102004017",
+  "name": "Talflex B1 B6 B12 Ketoprofeno Vitamina X Comprimido",
+  "description": "Talflex b1 b6 b12 ketoprofeno vitamina b1 b6 b12 x comprimido",
+  "offers": {
+    "price": 10.51,
+    "priceText": "10.51",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "7770102004017",
+  "brand": {
+    "name": "TALFLEX"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770102004017.jpg?v=1714440337",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:12.804Z"
+},
+{
+  "url": "https://farmacorp.com/products/751259",
+  "name": "Paracetamol 1G Generico X Tableta",
+  "description": "Paracetamol 1gr. Analgesicos no narcoticos  antipireticos.",
+  "offers": {
+    "price": 1.71,
+    "priceText": "1.71",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "751259",
+  "brand": {
+    "name": "PARACETAMOL"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/751259.jpg?v=1774900627",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:13.051Z"
+},
+{
+  "url": "https://farmacorp.com/products/281500",
+  "name": "Domper Digest X Tableta",
+  "description": "Domperidona 10mg-dimetilpolisiloxano 100mg-pancreatina 100mg. Digestivos  antiflatulentos.",
+  "offers": {
+    "price": 7.55,
+    "priceText": "7.55",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "281500",
+  "brand": {
+    "name": "DOMPER"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/domper_digest_2000x2000_ed482bdf-099c-4637-b55b-653c283ac2b3.jpg?v=1759844995",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:13.052Z"
+},
+{
+  "url": "https://farmacorp.com/products/120738",
+  "name": "Glucovance 500Mg Metformina Clorhidrato Y 5Mg Glibenclamida X Tableta",
+  "description": "Metformina clorhidrato 500mg-glibenclamida 5mg- . Antidiabeticos orales.",
+  "offers": {
+    "price": 2.98,
+    "priceText": "2.98",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "120738",
+  "brand": {
+    "name": "GLUCOVANCE"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/120738.jpg?v=1717011678",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:13.054Z"
+},
+{
+  "url": "https://farmacorp.com/products/7770102001931",
+  "name": "Glicenex Sr 1000Mg Metformina X Tableta",
+  "description": "Metformina clorhidrato 1000mg. Antidiabeticos orales.",
+  "offers": {
+    "price": 4.77,
+    "priceText": "4.77",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "7770102001931",
+  "brand": {
+    "name": "GLICENEX"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7770102001931.jpg?v=1714440316",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:13.123Z"
+},
+{
+  "url": "https://farmacorp.com/products/7792183488562",
+  "name": "Drimux-A 25Mg Espironolactona X Tableta",
+  "description": "Espironolactona 25mg. Cardiovascular y sangre.",
+  "offers": {
+    "price": 3.44,
+    "priceText": "3.44",
+    "priceCurrency": "BOB",
+    "availability": "InStock"
+  },
+  "gtin": "7792183488562",
+  "brand": {
+    "name": "DRIMUX-A"
+  },
+  "image": "https://cdn.shopify.com/s/files/1/0368/1363/5716/files/7792183488562.jpg?v=1714442084",
+  "reviewCount": null,
+  "rating": null,
+  "inputUrl": "https://farmacorp.com/collections/medicamentos",
+  "marketplace": "farmacorp.com",
+  "scrapedAt": "2026-12-11T06:01:14.951Z"
 }]
