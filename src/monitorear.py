@@ -1,4 +1,5 @@
 """Compara la captura de referencia con la actualización: cobertura, precios e informe de Evidently."""
+import warnings
 import pandas as pd
 from evidently import DataDefinition, Dataset, Report
 from evidently.presets import DataDriftPreset
@@ -29,4 +30,6 @@ def informe_evidently(ref, upd, destino):
     num = [c for c in NUMERICAS if ref[c].notna().any() and upd[c].notna().any()]
     definicion = DataDefinition(numerical_columns=num, categorical_columns=CATEGORICAS)
     a_dataset = lambda d: Dataset.from_pandas(d[num + CATEGORICAS].reset_index(drop=True), data_definition=definicion)
-    Report([DataDriftPreset()]).run(a_dataset(upd), a_dataset(ref)).save_html(str(destino))
+    with warnings.catch_warnings():
+        warnings.filterwarnings("ignore", category=RuntimeWarning)
+        Report([DataDriftPreset()]).run(a_dataset(upd), a_dataset(ref)).save_html(str(destino))
