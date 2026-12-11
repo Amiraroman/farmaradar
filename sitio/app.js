@@ -50,7 +50,7 @@ const COLUMNAS = {
 };
 
 function interpretar(nombre, texto) {
-  const d = nombre.endsWith('.json') ? JSON.parse(texto.replace(/^\uFEFF/, '')) : leerCSV(texto);
+  const d = nombre.endsWith('.json') ? JSON.parse(texto.replace(/^﻿/, '')) : leerCSV(texto);
   if (nombre === 'metadatos.json') {
     if (!d.valores_indicadores?.length || !d.modelo?.metricas_prueba) throw new Error(`${nombre}: faltan indicadores o métricas`);
     return d;
@@ -100,9 +100,14 @@ async function monitoreo() {
 async function enlaceEvidently() {
   let existe = false;
   try { existe = (await fetch('evidently.html', { method: 'HEAD' })).ok; } catch { /* sin informe */ }
-  $('#evidently').innerHTML = existe
-    ? '<a href="evidently.html" target="_blank" rel="noopener">Ver informe de Evidently</a>'
+  const htmlEnlace = existe
+    ? '<a class="drift-link" href="evidently.html" target="_blank" rel="noopener"><span class="drift-dot" aria-hidden="true"></span>Ver informe de Data Drift (Evidently)</a>'
     : 'Informe de Evidently: pendiente de la captura posterior';
+  $('#evidently').innerHTML = htmlEnlace;
+  const banner = $('#evidently-banner');
+  if (banner && existe) banner.innerHTML = htmlEnlace;
+  const heroBanner = $('#evidently-hero');
+  if (heroBanner && existe) heroBanner.innerHTML = htmlEnlace;
 }
 
 function hallazgos() {
@@ -201,7 +206,7 @@ function graficoMarcas() {
   const top = Object.keys(conteo).sort((a, b) => suma(b) - suma(a) || a.localeCompare(b)).slice(0, 8);
   crear('marcas', {
     type: 'bar',
-    data: { labels: top, datasets: tiendasVisibles().map((t) => ({ label: t, data: top.map((m) => conteo[m][t] || 0), backgroundColor: color(t), borderColor: css('--surface'), borderWidth: 1, borderRadius: 4 })) },
+    data: { labels: top, datasets: tiendasVisibles().map((t) => ({ label: t, data: top.map((m) => conteo[m][t] || 0), backgroundColor: color(t), borderColor: css('--surface'), borderWidth: 1, borderRadius: 2 })) },
     options: { indexAxis: 'y', scales: { x: { stacked: true, ticks: { precision: 0 } }, y: { stacked: true, grid: { display: false }, ticks: { autoSkip: false } } }, plugins: { legend: { position: 'bottom', labels: { usePointStyle: true } } } },
   });
 }
@@ -215,7 +220,7 @@ function graficoTramos() {
       labels: tramos.map((t) => t[0]),
       datasets: tiendasVisibles().map((t) => {
         const l = f.filter((p) => p.tienda === t);
-        return { label: t, data: tramos.map(([, a, b]) => (l.length ? (100 * l.filter((p) => p.precio_bob >= a && p.precio_bob < b).length) / l.length : 0)), backgroundColor: color(t), borderColor: css('--surface'), borderWidth: 1, borderRadius: 6 };
+        return { label: t, data: tramos.map(([, a, b]) => (l.length ? (100 * l.filter((p) => p.precio_bob >= a && p.precio_bob < b).length) / l.length : 0)), backgroundColor: color(t), borderColor: css('--surface'), borderWidth: 1, borderRadius: 2 };
       }),
     },
     options: {
@@ -251,7 +256,7 @@ function crear(id, config) {
   graficos[id]?.destroy();
   Chart.defaults.color = css('--ink-2');
   Chart.defaults.borderColor = css('--grid');
-  Chart.defaults.font.family = 'Manrope, system-ui, sans-serif';
+  Chart.defaults.font.family = 'Inter, system-ui, sans-serif';
   config.options = { maintainAspectRatio: false, animation: { duration: 300 }, ...config.options };
   graficos[id] = new Chart(document.getElementById(id), config);
 }
@@ -289,7 +294,7 @@ function rangos() {
       type: 'bar',
       data: {
         labels: g.map((r) => `${r.tienda.replace('Farmacias ', '')} (${r.productos})`),
-        datasets: [{ data: g.map((r) => [r.precio_p25, r.precio_p75]), backgroundColor: g.map((r) => `${color(r.tienda)}55`), barThickness: 11, borderRadius: 6, borderSkipped: false }],
+        datasets: [{ data: g.map((r) => [r.precio_p25, r.precio_p75]), backgroundColor: g.map((r) => `${color(r.tienda)}55`), barThickness: 11, borderRadius: 2, borderSkipped: false }],
       },
       options: {
         indexAxis: 'y',
@@ -373,7 +378,7 @@ function barrasShap() {
   const filas = datos.shap.slice(0, 10);
   crear('shap', {
     type: 'bar',
-    data: { labels: filas.map((f) => nombreVariable(f.variable)), datasets: [{ data: filas.map((f) => f.shap_abs_medio), backgroundColor: css('--chavez'), borderRadius: 4, barThickness: 14 }] },
+    data: { labels: filas.map((f) => nombreVariable(f.variable)), datasets: [{ data: filas.map((f) => f.shap_abs_medio), backgroundColor: css('--chavez'), borderRadius: 2, barThickness: 14 }] },
     options: {
       indexAxis: 'y',
       scales: { x: { beginAtZero: true }, y: { grid: { display: false }, ticks: { autoSkip: false } } },

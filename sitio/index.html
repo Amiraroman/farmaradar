@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FarmaRadar · Precios de farmacia en Cochabamba</title>
+<title>FarmaRadar · Monitor de precios de farmacias en Cochabamba</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -14,7 +14,7 @@
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="#inicio">
-      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#ff5d73"/><path d="M16 9h8v7h7v8h-7v7h-8v-7H9v-8h7z" fill="#fff"/></svg>
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="8" fill="#ff5d73"/><path d="M16 9h8v7h7v8h-7v7h-8v-7H9v-8h7z" fill="#fff"/></svg>
       <span>Farma<b>Radar</b></span>
     </a>
     <nav class="tabs" aria-label="Secciones">
@@ -39,29 +39,19 @@
     <section class="hero vista" data-vista="inicio">
       <div>
         <p class="pill">Cochabamba · catálogo web</p>
-        <h1>¿Cuánto cuesta cuidarte en <em>cada farmacia</em>?</h1>
-        <p>Farmacorp y Farmacias Chávez, comparadas en medicamentos y productos para mamá y bebé.</p>
+        <h1>Monitor de precios: <em>farmacias en Cochabamba</em></h1>
+        <p>Comparación de precios publicados por Farmacorp y Farmacias Chávez en medicamentos y productos para mamá y bebé.</p>
         <p class="small">Proyecto de <b>Amira Roman</b> · Big Data Analytics</p>
+        <div id="evidently-hero"></div>
         <dl class="facts" id="facts"></dl>
       </div>
-      <svg class="art" viewBox="0 0 360 280" aria-hidden="true">
-        <circle cx="190" cy="140" r="128" fill="#fff" opacity=".55"/>
-        <rect x="132" y="52" width="86" height="28" rx="8" fill="#26306b"/>
-        <rect x="116" y="76" width="118" height="160" rx="24" fill="#5967e8"/>
-        <rect x="116" y="122" width="118" height="72" fill="#fff"/>
-        <path d="M165 138h20v14h14v20h-14v14h-20v-14h-14v-20h14z" fill="#ff5d73"/>
-        <g transform="rotate(-35 66 190)"><rect x="22" y="172" width="90" height="36" rx="18" fill="#ffc94d"/><path d="M67 172h27a18 18 0 0 1 0 36H67z" fill="#ff5d73"/></g>
-        <g transform="rotate(12 285 170)"><rect x="262" y="128" width="52" height="106" rx="18" fill="#7fd4f5"/><rect x="258" y="112" width="60" height="20" rx="6" fill="#26306b"/><path d="M274 112c0-14 6-12 6-26a8 8 0 0 1 16 0c0 14 6 12 6 26z" fill="#ffc94d"/><path d="M272 156h16M272 174h24M272 192h16" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g>
-        <circle cx="76" cy="82" r="22" fill="#fff"/><path d="M62 96l28-28" stroke="#c9cdf5" stroke-width="4"/>
-        <circle cx="300" cy="62" r="13" fill="#ff5d73"/><circle cx="62" cy="250" r="10" fill="#5967e8"/>
-      </svg>
     </section>
 
     <div class="filtros" id="filtros">
       <div class="grupo" role="group" aria-label="Categoría" id="f-categoria">
         <button type="button" data-v="todas" aria-pressed="true">Todo</button>
-        <button type="button" data-v="medicamentos" aria-pressed="false">💊 Medicamentos</button>
-        <button type="button" data-v="mama_bebe" aria-pressed="false">🍼 Mamá y bebé</button>
+        <button type="button" data-v="medicamentos" aria-pressed="false">Medicamentos</button>
+        <button type="button" data-v="mama_bebe" aria-pressed="false">Mamá y bebé</button>
       </div>
       <div class="grupo" role="group" aria-label="Tienda" id="f-tienda">
         <button type="button" data-v="todas" aria-pressed="true">Ambas tiendas</button>
@@ -90,7 +80,7 @@
       </div>
       <div class="grid-2">
         <div class="card"><h3>Hallazgos</h3><p class="sub">Sobre toda la captura publicada.</p><ul class="insights" id="lista-hallazgos"></ul></div>
-        <div class="card rx"><h3>℞ Recomendaciones</h3><p class="sub">Sobre toda la captura publicada.</p><ul class="insights" id="lista-recomendaciones"></ul></div>
+        <div class="card rx"><h3>Recomendaciones</h3><p class="sub">Sobre toda la captura publicada.</p><ul class="insights" id="lista-recomendaciones"></ul></div>
       </div>
     </section>
 
@@ -154,6 +144,7 @@
       <div id="monitoreo" hidden>
         <h2>Cambios frente a la captura de referencia</h2>
         <p class="sub">Antes de leer cambios de precio, revisar la cobertura. Un cambio en los datos no demuestra que el modelo haya empeorado.</p>
+        <div id="evidently-banner"></div>
         <div class="stats" id="monitoreo-datos"></div>
       </div>
       <h2>Método, fuentes y límites</h2>
